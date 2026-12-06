@@ -1,0 +1,357 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ms_stock_value_ledger
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20260628\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 10:37+0000\n"
+"PO-Revision-Date: 2026-11-26 10:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields.selection,name:ms_stock_value_ledger.selection__ms_stock_value_ledger_line__line_type__adjust
+msgid "Adjustment"
+msgstr "تسوية"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__balance_cost
+msgid "Average Cost After"
+msgstr "متوسط التكلفة بعد الحركة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_line__account_balance
+msgid ""
+"Balance of the posted journal items of the product on its stock valuation "
+"account after this row."
+msgstr "رصيد القيود المرحّلة للصنف على حساب المخزون بعد هذا السطر."
+
+#. module: ms_stock_value_ledger
+#. odoo-python
+#: code:addons/ms_stock_value_ledger/models/stock_value_ledger.py:0
+msgid "Balances before %(date)s."
+msgstr "الأرصدة قبل %(date)s."
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_search
+msgid "Changed the Difference"
+msgstr "غيّرت الفرق"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__create_uid
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__create_date
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_line__entry_amount
+msgid ""
+"Debit - credit posted on the stock valuation account by the journal entries "
+"of this row."
+msgstr "المدين - الدائن المرحّل على حساب المخزون بقيود هذا السطر."
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__difference
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_list
+msgid "Difference"
+msgstr "الفرق"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__diff_change
+msgid "Difference Change"
+msgstr "تغيّر الفرق"
+
+#. module: ms_stock_value_ledger
+#. odoo-python
+#: code:addons/ms_stock_value_ledger/models/stock_value_ledger.py:0
+msgid "Difference with the inventory valuation report"
+msgstr "فرق مع تقرير تقييم المخزون"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__display_name
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__name
+msgid "Document / Move"
+msgstr "المستند / الحركة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_line__move_value
+msgid "Effect of this row on the inventory value."
+msgstr "أثر هذا السطر على قيمة المخزون."
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_list
+msgid "Entry"
+msgstr "القيد"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__note
+msgid "Explanation"
+msgstr "الشرح"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__date_from
+msgid "From"
+msgstr "من"
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_wizard_form
+msgid "From the first move"
+msgstr "من أول حركة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_line__diff_change
+msgid ""
+"How much this row changed the difference: Move Value - Journal Amount. The "
+"rows where it is not zero are the ones to look at."
+msgstr ""
+"مقدار ما غيّره هذا السطر في الفرق: قيمة الحركة - مبلغ القيد. السطور التي "
+"قيمتها ليست صفراً هي التي يجب مراجعتها."
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__id
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields.selection,name:ms_stock_value_ledger.selection__ms_stock_value_ledger_line__line_type__in
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_search
+msgid "Incoming"
+msgstr "وارد"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__stock_value
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_list
+msgid "Inventory Value"
+msgstr "قيمة المخزون"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_line__difference
+msgid "Inventory Value - Stock Account Balance."
+msgstr "قيمة المخزون - رصيد حساب المخزون."
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__entry_amount
+msgid "Journal Amount"
+msgstr "مبلغ القيد"
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_search
+msgid "Journal Entries Only"
+msgstr "قيود بدون حركة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__account_move_id
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: ms_stock_value_ledger
+#. odoo-python
+#: code:addons/ms_stock_value_ledger/models/stock_value_ledger.py:0
+msgid ""
+"Journal entry on the stock account without a stock move: it changes the "
+"account balance but not the inventory value."
+msgstr ""
+"قيد على حساب المخزون بدون حركة مخزنية: يغيّر رصيد الحساب ولا يغيّر قيمة "
+"المخزون."
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields.selection,name:ms_stock_value_ledger.selection__ms_stock_value_ledger_line__line_type__entry
+msgid "Journal entry only"
+msgstr "قيد بدون حركة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__write_uid
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__write_date
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_search
+msgid "Month"
+msgstr "الشهر"
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_list
+msgid "Move"
+msgstr "الحركة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__move_value
+msgid "Move Value"
+msgstr "قيمة الحركة"
+
+#. module: ms_stock_value_ledger
+#. odoo-python
+#: code:addons/ms_stock_value_ledger/models/stock_value_ledger.py:0
+#: model:ir.model.fields.selection,name:ms_stock_value_ledger.selection__ms_stock_value_ledger_line__line_type__opening
+msgid "Opening balance"
+msgstr "رصيد افتتاحي"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields.selection,name:ms_stock_value_ledger.selection__ms_stock_value_ledger_line__line_type__out
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_search
+msgid "Outgoing"
+msgstr "صادر"
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_wizard_form
+msgid "Period"
+msgstr "الفترة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_line__quantity
+msgid ""
+"Positive: received in the valued stock. Negative: left the valued stock."
+msgstr "موجب: دخل المخزون المقيَّم. سالب: خرج من المخزون المقيَّم."
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields.selection,name:ms_stock_value_ledger.selection__ms_stock_value_ledger_line__line_type__price
+msgid "Price change"
+msgstr "تغيير السعر"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__product_id
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__product_id
+msgid "Product"
+msgstr "الصنف"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__balance_qty
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_list
+msgid "Qty Balance"
+msgstr "رصيد الكمية"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__quantity
+msgid "Qty In / Out"
+msgstr "الكمية الداخلة أو الخارجة"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__date_from
+msgid "Rows before this date are summed in one opening balance row."
+msgstr "السطور قبل هذا التاريخ تُجمع في سطر رصيد افتتاحي واحد."
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_wizard_form
+msgid "Show"
+msgstr "عرض"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__account_balance
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_list
+msgid "Stock Account Balance"
+msgstr "رصيد حساب المخزون"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__move_id
+msgid "Stock Move"
+msgstr "الحركة المخزنية"
+
+#. module: ms_stock_value_ledger
+#: model:ir.actions.act_window,name:ms_stock_value_ledger.action_ms_stock_value_ledger_wizard
+#: model:ir.ui.menu,name:ms_stock_value_ledger.menu_ms_stock_value_ledger
+msgid "Stock Value Ledger"
+msgstr "كشف حركة وقيمة الصنف"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model,name:ms_stock_value_ledger.model_ms_stock_value_ledger_line
+msgid "Stock Value Ledger Line"
+msgstr "سطر كشف حركة وقيمة الصنف"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model,name:ms_stock_value_ledger.model_ms_stock_value_ledger_wizard
+msgid "Stock Value Ledger Wizard"
+msgstr "معالج كشف حركة وقيمة الصنف"
+
+#. module: ms_stock_value_ledger
+#. odoo-python
+#: code:addons/ms_stock_value_ledger/models/stock_value_ledger.py:0
+msgid "Stock Value Ledger: %(product)s - %(account)s"
+msgstr "كشف حركة وقيمة الصنف: %(product)s - %(account)s"
+
+#. module: ms_stock_value_ledger
+#. odoo-python
+#: code:addons/ms_stock_value_ledger/models/stock_value_ledger.py:0
+msgid ""
+"The moves above give %(value)s for %(qty)s units, the inventory valuation "
+"report uses %(r_value)s for %(r_qty)s units."
+msgstr ""
+"الحركات أعلاه تعطي %(value)s لكمية %(qty)s، وتقرير تقييم المخزون يستخدم "
+"%(r_value)s لكمية %(r_qty)s."
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_wizard__date_to
+msgid "To"
+msgstr "إلى"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__token
+msgid "Token"
+msgstr ""
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__line_type
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_line_search
+msgid "Type"
+msgstr "النوع"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,field_description:ms_stock_value_ledger.field_ms_stock_value_ledger_line__unit_cost
+msgid "Unit Cost"
+msgstr "تكلفة الوحدة"
+
+#. module: ms_stock_value_ledger
+#: model_terms:ir.ui.view,arch_db:ms_stock_value_ledger.view_ms_stock_value_ledger_wizard_form
+msgid "Until today"
+msgstr "حتى اليوم"
+
+#. module: ms_stock_value_ledger
+#: model:ir.model.fields,help:ms_stock_value_ledger.field_ms_stock_value_ledger_line__stock_value
+msgid "Value of the stock on hand after this row."
+msgstr "قيمة المخزون المتاح بعد هذا السطر."
+
+#. module: ms_stock_value_ledger
+#. odoo-python
+#: code:addons/ms_stock_value_ledger/models/stock_value_ledger.py:0
+msgid "no stock account"
+msgstr "بدون حساب مخزون"

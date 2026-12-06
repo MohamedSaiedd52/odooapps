@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+    <t t-inherit="stock_account.StockValuationReport.StockVariation" t-inherit-mode="extension">
+        <xpath expr="//StockValuationReportLine" position="attributes">
+            <attribute name="onClickMethod">() => this.controller.openStockVariation()</attribute>
+        </xpath>
+    </t>
+</templates>

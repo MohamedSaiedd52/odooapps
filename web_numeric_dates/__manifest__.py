@@ -1,0 +1,17 @@
+{
+    'name': 'Numeric Date Format Everywhere | 21/11/2026 instead of Nov 21',
+    'version': '19.0.1.0.0',
+    'summary': 'Show every date and datetime field with the Date Format of the user language (14/11/2026 13:00) instead of the Odoo 19 month-name format (Nov 14).',
+    'category': 'Extra Tools',
+    'author': 'Mohamed Saied',
+    'support': 'MohamedSaiedd53@gmail.com',
+    'license': 'LGPL-3',
+    'depends': ['web'],
+    'assets': {'web.assets_backend': ['web_numeric_dates/static/src/numeric_dates.js']},
+    'price': 15.0,
+    'currency': 'USD',
+    'images': ['static/description/banner.gif'],
+    'installable': True,
+    'application': False,
+    'auto_install': False,
+}

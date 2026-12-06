@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="search_helper_wizard_view_form" model="ir.ui.view">
+        <field name="name">search.helper.wizard.form</field>
+        <field name="model">search.helper.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Search Helper" create="0" delete="0">
+                <sheet>
+                    <field name="searched" invisible="1"/>
+                    <group>
+                        <group>
+                            <field name="model_id" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="term" placeholder="e.g. Product"/>
+                        </group>
+                        <group>
+                            <button name="action_search" type="object" string="Search" class="btn-primary" icon="fa-search"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert" invisible="searched">
+                        Choose the screen and type the field name as you see it; you get the ready-made filter and how to use it.
+                    </div>
+                    <div class="alert alert-warning" role="alert" invisible="not searched or line_ids">
+                        No field with this name on this screen. Try a single word from the name.
+                    </div>
+                    <field name="line_ids" invisible="not line_ids" nolabel="1">
+                        <list editable="bottom" create="0" delete="0" no_open="1">
+                            <field name="label"/>
+                            <field name="ttype" optional="hide"/>
+                            <field name="operator"/>
+                            <field name="value" invisible="operator in ('set', 'not_set')"/>
+                            <field name="domain"/>
+                            <button name="action_open" type="object" string="Show Results" class="btn-primary" icon="fa-list"/>
+                            <button name="action_show_instructions" type="object" string="Instructions" icon="fa-info-circle"/>
+                            <button name="action_save_favorite" type="object" string="Save to Favorites" icon="fa-star"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="search_helper_line_view_form" model="ir.ui.view">
+        <field name="name">search.helper.line.form</field>
+        <field name="model">search.helper.line</field>
+        <field name="arch" type="xml">
+            <form string="Search Instructions" edit="0" create="0">
+                <group>
+                    <field name="label"/>
+                    <field name="path"/>
+                    <field name="domain" widget="CopyClipboardChar"/>
+                </group>
+                <field name="instructions" nolabel="1"/>
+                <footer>
+                    <button name="action_open" type="object" string="Show Results" class="btn-primary"/>
+                    <button special="cancel" string="Close"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="search_helper_wizard_action" model="ir.actions.act_window">
+        <field name="name">Search Helper</field>
+        <field name="res_model">search.helper.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <menuitem id="search_helper_menu"
+              name="Search Helper"
+              parent="base.menu_custom"
+              action="search_helper_wizard_action"
+              groups="base.group_system"
+              sequence="1"/>
+</odoo>

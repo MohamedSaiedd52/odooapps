@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_stock_move_edit_list" model="ir.ui.view">
+        <field name="name">ms.stock.move.edit.list</field>
+        <field name="model">ms.stock.move.edit</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" import="0">
+                <field name="date"/>
+                <field name="warehouse_id"/>
+                <field name="purchase_id"/>
+                <field name="reference"/>
+                <field name="partner_id"/>
+                <field name="default_code"/>
+                <field name="product_id"/>
+                <field name="quantity" sum="Quantity"/>
+                <field name="uom_id"/>
+                <field name="bill_names"/>
+                <field name="bill_rate"/>
+                <field name="bill_price_unit"/>
+                <field name="bill_currency_id"/>
+                <field name="bill_total"/>
+                <field name="unit_value"/>
+                <field name="value" sum="Total Value"/>
+                <field name="currency_id" string="Receipt Currency"/>
+                <field name="location_id"/>
+                <field name="location_dest_id"/>
+                <field name="landed_cost" sum="Landed Cost"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="product_categ_id" optional="hide"/>
+                <field name="picking_type_id" optional="hide"/>
+                <field name="move_type" optional="hide"/>
+                <button name="action_open_move" type="object" string="Move" icon="fa-exchange" class="btn-link"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_ms_stock_move_edit_pivot" model="ir.ui.view">
+        <field name="name">ms.stock.move.edit.pivot</field>
+        <field name="model">ms.stock.move.edit</field>
+        <field name="arch" type="xml">
+            <pivot>
+                <field name="partner_id" type="row"/>
+                <field name="date" interval="month" type="col"/>
+                <field name="quantity" type="measure"/>
+                <field name="value" type="measure"/>
+                <field name="landed_cost" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_ms_stock_move_edit_search" model="ir.ui.view">
+        <field name="name">ms.stock.move.edit.search</field>
+        <field name="model">ms.stock.move.edit</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="reference"/>
+                <field name="product_id" filter_domain="['|', ('product_id', 'ilike', self), ('default_code', 'ilike', self)]"/>
+                <field name="purchase_id"/>
+                <field name="partner_id"/>
+                <field name="bill_names"/>
+                <field name="warehouse_id"/>
+                <field name="location_id"/>
+                <field name="location_dest_id"/>
+                <field name="product_categ_id"/>
+                <filter name="purchase" string="Purchases" domain="[('purchase_id', '!=', False)]"/>
+                <separator/>
+                <filter name="incoming" string="Incoming" domain="[('move_type', '=', 'in')]"/>
+                <filter name="outgoing" string="Outgoing" domain="[('move_type', '=', 'out')]"/>
+                <filter name="other" string="Internal / Other" domain="[('move_type', '=', 'other')]"/>
+                <separator/>
+                <filter name="billed" string="Billed" domain="[('has_bill', '=', True)]"/>
+                <filter name="not_billed" string="Not Billed" domain="[('has_bill', '=', False)]"/>
+                <separator/>
+                <filter name="with_landed_cost" string="With Landed Cost" domain="[('landed_cost', '!=', False)]"/>
+                <separator/>
+                <filter name="filter_date" string="Date" date="date"/>
+                <group>
+                    <filter name="group_vendor" string="Vendor" context="{'group_by': 'partner_id'}"/>
+                    <filter name="group_purchase" string="Purchase Order" context="{'group_by': 'purchase_id'}"/>
+                    <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_categ" string="Product Category" context="{'group_by': 'product_categ_id'}"/>
+                    <filter name="group_warehouse" string="Receipt WH" context="{'group_by': 'warehouse_id'}"/>
+                    <filter name="group_bill_currency" string="Bill Currency" context="{'group_by': 'bill_currency_id'}"/>
+                    <filter name="group_date" string="Date" context="{'group_by': 'date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_ms_stock_move_edit" model="ir.actions.act_window">
+        <field name="name">Stock Moves Analysis</field>
+        <field name="res_model">ms.stock.move.edit</field>
+        <field name="view_mode">list,pivot</field>
+        <field name="search_view_id" ref="view_ms_stock_move_edit_search"/>
+        <field name="context">{'search_default_purchase': 1}</field>
+    </record>
+
+    <menuitem id="menu_ms_stock_move_edit"
+              name="Stock Moves Analysis"
+              parent="stock.menu_warehouse_report"
+              action="action_ms_stock_move_edit"
+              groups="stock.group_stock_manager,account.group_account_user,account.group_account_readonly"
+              sequence="165"/>
+</odoo>

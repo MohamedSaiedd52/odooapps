@@ -1,0 +1,16 @@
+{
+    'name': 'Create Bill Button | One-Click Vendor Bill from Purchase Order',
+    'version': '19.0.1.0.0',
+    'summary': 'Brings back the "Create Bill" button on purchase orders. Odoo 19 only shows "Upload Bill"; create the vendor bill in one click again.',
+    'category': 'Inventory/Purchase',
+    'author': 'Mohamed Saied',
+    'support': 'MohamedSaiedd53@gmail.com',
+    'license': 'LGPL-3',
+    'depends': ['purchase'],
+    'data': ['views/purchase_order_views.xml'],
+    'price': 9.0,
+    'currency': 'USD',
+    'images': ['static/description/banner.gif'],
+    'installable': True,
+    'application': False,
+}

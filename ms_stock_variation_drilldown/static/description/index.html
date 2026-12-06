@@ -1,0 +1,79 @@
+<section style="max-width:1100px;margin:0 auto;padding:24px 16px;font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:#1f2937;line-height:1.7;">
+<div style="background:#f8f5f7;border:1px solid #e5e0e4;border-left:6px solid #714B67;border-radius:12px;padding:26px 30px;">
+<h1 style="margin:0 0 8px;font-size:30px;color:#714B67;">Stock Variation Drill-down</h1>
+<p style="margin:0;font-size:17px;color:#4b5563;">Click the Stock Variation line of the Inventory Valuation closing and see, product by product, where the difference with the stock account comes from.</p>
+<p style="margin:14px 0 0;font-size:13px;color:#6b7280;">
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Odoo 19</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Inventory Valuation</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Accounting</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Closing</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">AVCO</span>
+</p></div>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Why this module</h2>
+<p style="margin:0 0 10px;font-size:15px;color:#4b5563;">In the Odoo 19 Inventory Valuation closing report, <b>Stock Variation</b> is a computed figure: the inventory value of the stock, minus the posted balance of the stock valuation account. It is the amount the closing entry will post, and it cannot be opened.</p>
+<p style="margin:0 0 10px;font-size:15px;color:#4b5563;">When the figure looks wrong, the accountant has no way to find the product or the document behind it. This module makes the line clickable and explains it down to the stock move.</p>
+<h2 style="font-size:23px;color:#714B67;margin:30px 0 4px;">Key features</h2>
+<table style="width:100%;border-collapse:separate;border-spacing:12px;margin:0 -12px;">
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Clickable Stock Variation</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">The line and its stock valuation account sub-lines open the breakdown.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">One row per product</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Inventory value, journal items balance and the difference between them.</p></td>
+</tr>
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Totals that match</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">The differences of an account add up to the amount the closing would post on it.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Open the documents</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Each row opens its journal items or its stock moves.</p></td>
+</tr>
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Value trace</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Replays every move of a product: quantity, cost, value and the running average, with an explanation.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Vendor returns and landed costs</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Returns leave at the cost of their receipt; optional accounts split the landed cost entry.</p></td>
+</tr>
+</table>
+<h2 style="font-size:23px;color:#714B67;margin:30px 0 4px;">How it works</h2>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">1</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">The report</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">Accounting &gt; Review &gt; Inventory Valuation. Click the Stock Variation line or one account under it.</p>
+</div>
+<img src="01_report.png" alt="The report" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">2</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">The breakdown</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">One row per product with the inventory value, what is posted on the stock account and the difference.</p>
+</div>
+<img src="02_breakdown.png" alt="The breakdown" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">3</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">How the value was built</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">The magnifier on a product replays its moves in order, with the running quantity, value and cost.</p>
+</div>
+<img src="03_value_trace.png" alt="How the value was built" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">4</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">Optional: landed cost accounts</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">On the company form, two accounts split the landed cost entry between stock, manufacturing and loading differences.</p>
+</div>
+<img src="04_company.png" alt="Optional: landed cost accounts" style="width:100%;display:block;"/>
+</div>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Good to know</h2>
+<ul style="margin:0;padding-left:22px;color:#4b5563;font-size:14.5px;">
+<li style="margin-bottom:6px;">Rows without a product show the entries posted on the stock account manually or by a previous closing.</li>
+<li style="margin-bottom:6px;">A receipt partly returned to the vendor: the returned quantity is valued at the bill price, and an average cost product leaves at the unit value of its receipt, so a receipt returned and credited leaves the cost of the product as it was before.</li>
+<li style="margin-bottom:6px;">If the two landed cost accounts are empty, the standard Odoo behaviour applies.</li>
+</ul>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Technical information</h2>
+<table style="border-collapse:collapse;width:100%;font-size:14px;">
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Odoo version</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">19.0 (Community and Enterprise)</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Depends on</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">purchase_stock, stock_landed_costs</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">License</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">LGPL-3</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Author</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">Mohamed Saied</td></tr>
+</table>
+<div style="margin-top:30px;background:#714B67;border-radius:12px;padding:20px 26px;color:#ffffff;">
+<b style="font-size:18px;">Need help or a customisation?</b>
+<p style="margin:6px 0 0;font-size:14.5px;color:#f3e9f0;">Contact Mohamed Saied: <a href="mailto:MohamedSaiedd53@gmail.com" style="color:#ffffff;font-weight:bold;">MohamedSaiedd53@gmail.com</a>. Free support for installation questions and bug fixes.</p>
+</div></section>

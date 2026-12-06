@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_stock_value_ledger_line_list" model="ir.ui.view">
+        <field name="name">ms.stock.value.ledger.line.list</field>
+        <field name="model">ms.stock.value.ledger.line</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" import="0" default_order="sequence"
+                  action="action_open_row" type="object"
+                  decoration-info="line_type in ('opening', 'price')"
+                  decoration-muted="line_type == 'entry'"
+                  decoration-warning="line_type == 'adjust'">
+                <field name="currency_id" column_invisible="1"/>
+                <field name="move_id" column_invisible="1"/>
+                <field name="account_move_id" column_invisible="1"/>
+                <field name="sequence"/>
+                <field name="date" optional="show"/>
+                <field name="name"/>
+                <field name="line_type" optional="hide"/>
+                <field name="quantity" sum="Qty Balance"
+                       decoration-success="quantity &gt; 0" decoration-danger="quantity &lt; 0"/>
+                <field name="unit_cost"/>
+                <field name="move_value" sum="Inventory Value" optional="hide"/>
+                <field name="balance_qty"/>
+                <field name="balance_cost" optional="hide"/>
+                <field name="stock_value"/>
+                <field name="entry_amount" sum="Stock Account Balance" optional="hide"/>
+                <field name="account_balance"/>
+                <field name="difference" decoration-danger="difference != 0" decoration-bf="diff_change != 0"/>
+                <field name="diff_change" sum="Difference" optional="show"
+                       decoration-danger="diff_change != 0"/>
+                <field name="note" optional="hide"/>
+                <button name="action_open_move" type="object" string="Move" icon="fa-exchange" class="btn-link"
+                        invisible="not move_id"/>
+                <button name="action_open_entry" type="object" string="Entry" icon="fa-book" class="btn-link"
+                        invisible="not account_move_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_ms_stock_value_ledger_line_search" model="ir.ui.view">
+        <field name="name">ms.stock.value.ledger.line.search</field>
+        <field name="model">ms.stock.value.ledger.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <filter name="changed_difference" string="Changed the Difference" domain="[('diff_change', '!=', 0)]"/>
+                <separator/>
+                <filter name="incoming" string="Incoming" domain="[('line_type', '=', 'in')]"/>
+                <filter name="outgoing" string="Outgoing" domain="[('line_type', '=', 'out')]"/>
+                <filter name="entries" string="Journal Entries Only" domain="[('line_type', '=', 'entry')]"/>
+                <group>
+                    <filter name="group_type" string="Type" context="{'group_by': 'line_type'}"/>
+                    <filter name="group_month" string="Month" context="{'group_by': 'date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_ms_stock_value_ledger_wizard_form" model="ir.ui.view">
+        <field name="name">ms.stock.value.ledger.wizard.form</field>
+        <field name="model">ms.stock.value.ledger.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="product_id" options="{'no_create': True}"/>
+                    <label for="date_from" string="Period"/>
+                    <div class="o_row">
+                        <field name="date_from" placeholder="From the first move"/>
+                        <field name="date_to" placeholder="Until today"/>
+                    </div>
+                </group>
+                <footer>
+                    <button name="action_open_ledger" type="object" string="Show" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_ms_stock_value_ledger_wizard" model="ir.actions.act_window">
+        <field name="name">Stock Value Ledger</field>
+        <field name="res_model">ms.stock.value.ledger.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="menu_ms_stock_value_ledger"
+              name="Stock Value Ledger"
+              parent="stock.menu_warehouse_report"
+              action="action_ms_stock_value_ledger_wizard"
+              groups="stock.group_stock_manager,account.group_account_user,account.group_account_readonly"
+              sequence="160"/>
+</odoo>

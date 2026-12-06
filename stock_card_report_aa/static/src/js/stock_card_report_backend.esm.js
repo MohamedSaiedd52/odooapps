@@ -1,79 +1,50 @@
-/** @odoo-module **/
-import { registry } from "@web/core/registry";
-import { Component, onWillStart, xml, useEffect } from "@odoo/owl";
-import { useService } from "@web/core/utils/hooks";
+import {Component, markup, onWillStart, xml} from "@odoo/owl";
+import {registry} from "@web/core/registry";
+import {useService} from "@web/core/utils/hooks";
+import {standardActionServiceProps} from "@web/webclient/actions/action_service";
 
-export class ReportBackend extends Component {
+export class StockCardReportBackend extends Component {
+    static template = xml`
+        <div class="o_action h-100 overflow-auto bg-view" t-on-click="onClick">
+            <div class="report_container" t-out="html"/>
+        </div>`;
+    static props = {...standardActionServiceProps};
+
     setup() {
         this.actionService = useService("action");
         this.orm = useService("orm");
-        this.id = this.props.action.context.active_id;
-        this.html = null;
-
-        onWillStart(this.onWillStart.bind(this));
-
-        useEffect(
-            (el) => {
-                if (!el || !this.html) {
-                    return;
-                }
-
-                // Parse the HTML content and attach event listeners
-                const container = document.createElement("div");
-                container.innerHTML = this.html;
-
-                container.querySelector('.o_stock_card_report_aas_print')?.addEventListener("click", () => {
-                    this.print();
-                });
-
-                container.querySelector('.o_stock_card_report_aas_export')?.addEventListener("click", () => {
-                    this.export();
-                });
-
-                // Append the content to the DOM
-                el.innerHTML = ""; // Clear previous content
-                el.appendChild(container);
-            },
-            () => [document.querySelector(".report_container")],
-        );
+        this.context = this.props.action.context || {};
+        this.resModel = this.context.active_model;
+        this.reportId = this.context.active_id;
+        this.html = "";
+        onWillStart(async () => {
+            const result = await this.orm.call(this.resModel, "get_html", [], {
+                context: this.context,
+            });
+            // Rendered server side by QWeb, hence already escaped
+            this.html = markup(result.html || "");
+        });
     }
 
-    async print() {
-        const result = await this.orm.call(
-            this.props.action.context.active_model,
+    onClick(ev) {
+        if (ev.target.closest(".o_stock_card_report_aas_print")) {
+            this.printReport("qweb-pdf");
+        } else if (ev.target.closest(".o_stock_card_report_aas_export")) {
+            this.printReport("xlsx");
+        }
+    }
+
+    async printReport(mode) {
+        const action = await this.orm.call(
+            this.resModel,
             "print_report",
-            [this.id],
-            { context: this.props.action.context, mode: "qweb-pdf" }
+            [[this.reportId]],
+            {mode, context: this.context}
         );
-        this.actionService.doAction(result);
-    }
-
-    async export() {
-        const result = await this.orm.call(
-            this.props.action.context.active_model,
-            "print_report",
-            [this.id],
-            { context: this.props.action.context, mode: "xlsx" }
-        );
-        this.actionService.doAction(result);
-    }
-
-    async onWillStart() {
-        await this.getHtml();
-    }
-
-    async getHtml() {
-        const result = await this.orm.call(
-            this.props.action.context.active_model,
-            "get_html",
-            [],
-            { context: this.props.action.context }
-        );
-        this.html = result.html;
+        return this.actionService.doAction(action);
     }
 }
 
-ReportBackend.template = xml`<div class="report_container"></div>`;
-registry.category("actions").add("stock_card_report_aa_backend", ReportBackend);
-
-
+registry
+    .category("actions")
+    .add("stock_card_report_aa_backend", StockCardReportBackend);

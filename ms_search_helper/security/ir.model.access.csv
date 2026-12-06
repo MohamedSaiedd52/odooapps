@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_search_helper_wizard,search.helper.wizard,model_search_helper_wizard,base.group_system,1,1,1,1
+access_search_helper_line,search.helper.line,model_search_helper_line,base.group_system,1,1,1,1

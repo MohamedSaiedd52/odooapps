@@ -1,0 +1,164 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ms_unit_cost_history
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ms_unit_cost_history
+#: model:ir.actions.act_window,name:ms_unit_cost_history.ms_unit_cost_history_action
+#: model:ir.ui.menu,name:ms_unit_cost_history.ms_unit_cost_history_menu
+msgid "Unit Cost History"
+msgstr "سجل تكلفة الوحدة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model,name:ms_unit_cost_history.model_ms_unit_cost_history
+msgid "Unit Cost History (All Products)"
+msgstr "سجل تكلفة الوحدة (كل المنتجات)"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__date
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__product_id
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Product"
+msgstr "المنتج"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__categ_id
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__user_id
+msgid "User"
+msgstr "المستخدم"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__reference
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__description
+msgid "Description"
+msgstr "الوصف"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__res_model_name
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Type"
+msgstr "النوع"
+
+#. module: ms_unit_cost_history
+#. odoo-python
+#: code:addons/ms_unit_cost_history/models/unit_cost_history.py:0
+#: model:ir.model.fields.selection,name:ms_unit_cost_history.selection__ms_unit_cost_history__res_model_name__stock_move
+msgid "Stock Move"
+msgstr "حركة مخزون"
+
+#. module: ms_unit_cost_history
+#. odoo-python
+#: code:addons/ms_unit_cost_history/models/unit_cost_history.py:0
+#: model:ir.model.fields.selection,name:ms_unit_cost_history.selection__ms_unit_cost_history__res_model_name__product_value
+msgid "Cost Adjustment"
+msgstr "تعديل تكلفة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__quantity
+msgid "Added Quantity"
+msgstr "الكمية المضافة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__value
+msgid "Value"
+msgstr "القيمة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__added_value
+msgid "Added Value"
+msgstr "القيمة المضافة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__total_quantity
+msgid "Total Quantity"
+msgstr "إجمالي الكمية"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__total_value
+msgid "Total Value"
+msgstr "إجمالي القيمة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__avco_value
+msgid "Unit Cost"
+msgstr "تكلفة الوحدة"
+
+#. module: ms_unit_cost_history
+#: model:ir.model.fields,field_description:ms_unit_cost_history.field_ms_unit_cost_history__justification
+msgid "Justification"
+msgstr "التبرير"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_list
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_list
+msgid "Open the stock move / cost adjustment"
+msgstr "فتح حركة المخزون / تعديل التكلفة"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Stock Moves"
+msgstr "حركات المخزون"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Cost Adjustments"
+msgstr "تعديلات التكلفة"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Incoming"
+msgstr "وارد"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.ui.view,arch_db:ms_unit_cost_history.ms_unit_cost_history_view_search
+msgid "Outgoing"
+msgstr "صادر"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.actions.act_window,help:ms_unit_cost_history.ms_unit_cost_history_action
+msgid "No cost history yet"
+msgstr "لا يوجد سجل تكلفة بعد"
+
+#. module: ms_unit_cost_history
+#: model_terms:ir.actions.act_window,help:ms_unit_cost_history.ms_unit_cost_history_action
+msgid "Valued stock moves and manual cost adjustments of all products appear here."
+msgstr "تظهر هنا حركات المخزون المقيّمة وتعديلات التكلفة اليدوية لكل المنتجات."

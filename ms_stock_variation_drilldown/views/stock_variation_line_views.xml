@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_stock_variation_line_list" model="ir.ui.view">
+        <field name="name">ms.stock.variation.line.list</field>
+        <field name="model">ms.stock.variation.line</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" import="0" action="action_open_row" type="object"
+                  decoration-muted="difference == 0"
+                  decoration-info="line_type != 'product'">
+                <field name="currency_id" column_invisible="1"/>
+                <field name="account_id" optional="hide"/>
+                <field name="name"/>
+                <field name="line_type" optional="hide"/>
+                <field name="categ_id" optional="show"/>
+                <field name="date" optional="hide"/>
+                <field name="quantity" sum="On Hand"/>
+                <field name="inventory_value" sum="Inventory Value"/>
+                <button name="action_open_value_trace" type="object" icon="fa-search-plus" class="btn-link"
+                        title="How was this inventory value built?"
+                        invisible="line_type != 'product'"/>
+                <field name="accounting_value" sum="Journal Items"/>
+                <field name="difference" sum="Variation"
+                       decoration-danger="difference &lt; 0" decoration-success="difference &gt; 0"/>
+                <field name="return_cost_gap" sum="Return Cost Gap" optional="show"
+                       decoration-warning="return_cost_gap != 0"/>
+                <button name="action_open_return_revaluation" type="object" string="Revalue"
+                        icon="fa-wrench" class="btn-link"
+                        invisible="line_type != 'product' or return_cost_gap == 0"/>
+                <button name="action_open_journal_items" type="object" string="Journal Items"
+                        icon="fa-book" class="btn-link"
+                        invisible="line_type == 'location'"/>
+                <button name="action_open_stock_moves" type="object" string="Stock Moves"
+                        icon="fa-exchange" class="btn-link"
+                        invisible="line_type == 'no_product'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_ms_stock_value_trace_line_list" model="ir.ui.view">
+        <field name="name">ms.stock.value.trace.line.list</field>
+        <field name="model">ms.stock.value.trace.line</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" import="0" default_order="sequence"
+                  decoration-success="event_type == 'in'" decoration-danger="event_type == 'out'"
+                  decoration-info="event_type in ('opening', 'price')" decoration-warning="event_type == 'adjust'"
+                  decoration-bf="event_type == 'result'">
+                <field name="currency_id" column_invisible="1"/>
+                <field name="date"/>
+                <field name="event_type"/>
+                <field name="name"/>
+                <field name="quantity" sum="Quantity"/>
+                <field name="unit_cost"/>
+                <field name="value_change" sum="Value"/>
+                <field name="stored_value" optional="show"/>
+                <field name="balance_qty"/>
+                <field name="balance_value"/>
+                <field name="balance_cost"/>
+                <field name="note"/>
+                <button name="action_open_move" type="object" string="Move" icon="fa-exchange" class="btn-link"
+                        invisible="not move_id"/>
+                <field name="move_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_ms_stock_return_revaluation_form" model="ir.ui.view">
+        <field name="name">ms.stock.return.revaluation.form</field>
+        <field name="model">ms.stock.return.revaluation</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <field name="currency_id" invisible="1"/>
+                    <field name="has_lines" invisible="1"/>
+                    <field name="cost_method" invisible="1"/>
+                    <div class="alert alert-info" role="alert" invisible="not has_lines">
+                        These receipts were valued before the return rule: their returned quantity still
+                        carries the purchase order price, or their returns left at the average cost. Revalue
+                        brings the receipts to the bill price, takes the returns out at the cost of their
+                        receipt and Odoo recomputes the cost. No journal entry is posted. New receipts and
+                        returns need no action.
+                    </div>
+                    <div class="alert alert-secondary" role="alert" invisible="has_lines">
+                        Nothing to correct for this product.
+                    </div>
+                    <group>
+                        <group>
+                            <field name="product_id"/>
+                            <field name="qty_on_hand"/>
+                            <field name="current_cost"/>
+                            <field name="replay_cost" invisible="cost_method != 'average'"/>
+                            <field name="new_cost" invisible="not has_lines"/>
+                        </group>
+                        <group invisible="not has_lines">
+                            <field name="current_value"/>
+                            <field name="new_value"/>
+                            <field name="value_delta"/>
+                        </group>
+                    </group>
+                    <field name="line_ids" invisible="not has_lines">
+                        <list>
+                            <field name="currency_id" column_invisible="1"/>
+                            <field name="reference"/>
+                            <field name="received_qty"/>
+                            <field name="returned_qty"/>
+                            <field name="billed_qty"/>
+                            <field name="corrected_qty"/>
+                            <field name="po_unit_price"/>
+                            <field name="bill_unit_price"/>
+                            <field name="current_value"/>
+                            <field name="new_value"/>
+                            <field name="delta" sum="Difference"/>
+                            <field name="return_current_value" optional="show"/>
+                            <field name="return_new_value" optional="show"/>
+                            <field name="method"/>
+                        </list>
+                    </field>
+                </sheet>
+                <footer>
+                    <button name="action_apply" type="object" string="Revalue" class="btn-primary"
+                            invisible="not has_lines"
+                            confirm="The cost of the product will be recomputed. Continue?"/>
+                    <button string="Close" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_ms_stock_variation_line_search" model="ir.ui.view">
+        <field name="name">ms.stock.variation.line.search</field>
+        <field name="model">ms.stock.variation.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="product_id"/>
+                <field name="categ_id"/>
+                <field name="account_id"/>
+                <filter name="with_variation" string="With Variation" domain="[('difference', '!=', 0)]"/>
+                <filter name="return_cost_issue" string="Return Cost Issue" domain="[('return_cost_gap', '!=', 0)]"/>
+                <separator/>
+                <filter name="in_stock" string="In Stock" domain="[('inventory_value', '!=', 0)]"/>
+                <filter name="not_in_stock" string="Not In Stock" domain="[('inventory_value', '=', 0)]"/>
+                <separator/>
+                <filter name="products" string="Products" domain="[('line_type', '=', 'product')]"/>
+                <filter name="others" string="Without Product / Locations" domain="[('line_type', '!=', 'product')]"/>
+                <group>
+                    <filter name="group_account" string="Stock Valuation Account" context="{'group_by': 'account_id'}"/>
+                    <filter name="group_categ" string="Product Category" context="{'group_by': 'categ_id'}"/>
+                    <filter name="group_type" string="Source" context="{'group_by': 'line_type'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+</odoo>

@@ -15,7 +15,7 @@
         <field name="report_file">stock_card_report_aa.report_stock_card_report_aa_pdf</field>
         <field
             name="print_report_name"
-        >'Stock Card Report - [%s]' % (object.location_id.complete_name)</field>
+        >'Stock Card Report - [%s]' % (object.location_display)</field>
         <field name="paperformat_id" ref="stock_card_report_aa.paperformat_stock_card" />
     </record>
 

@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ms_stock_move_edit_stock_manager,ms.stock.move.edit stock manager,model_ms_stock_move_edit,stock.group_stock_manager,1,0,0,0
+access_ms_stock_move_edit_account_user,ms.stock.move.edit account user,model_ms_stock_move_edit,account.group_account_user,1,0,0,0
+access_ms_stock_move_edit_account_readonly,ms.stock.move.edit account readonly,model_ms_stock_move_edit,account.group_account_readonly,1,0,0,0

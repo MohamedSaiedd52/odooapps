@@ -1,0 +1,491 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ms_stock_variation_drilldown
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model,name:ms_stock_variation_drilldown.model_ms_stock_variation_line
+msgid "Stock Variation Breakdown Line"
+msgstr "سطر تفصيل فرق المخزون"
+
+#. module: ms_stock_variation_drilldown
+#. odoo-python
+#: code:addons/ms_stock_variation_drilldown/models/stock_variation_line.py:0
+msgid "Stock Variation Breakdown"
+msgstr "تفصيل فرق المخزون"
+
+#. module: ms_stock_variation_drilldown
+#. odoo-python
+#: code:addons/ms_stock_variation_drilldown/models/stock_variation_line.py:0
+msgid "Location reclassification (not posted yet)"
+msgstr "إعادة تصنيف المواقع (لم تُرحَّل بعد)"
+
+#. module: ms_stock_variation_drilldown
+#. odoo-python
+#: code:addons/ms_stock_variation_drilldown/models/stock_variation_line.py:0
+#: model:ir.model.fields.selection,name:ms_stock_variation_drilldown.selection__ms_stock_variation_line__line_type__no_product
+msgid "Journal items without product"
+msgstr "قيود بدون منتج"
+
+#. module: ms_stock_variation_drilldown
+#. odoo-python
+#: code:addons/ms_stock_variation_drilldown/models/stock_variation_line.py:0
+msgid "Journal Items - %(name)s"
+msgstr "عناصر اليومية - %(name)s"
+
+#. module: ms_stock_variation_drilldown
+#. odoo-python
+#: code:addons/ms_stock_variation_drilldown/models/stock_variation_line.py:0
+msgid "Stock Moves - %(name)s"
+msgstr "حركات المخزون - %(name)s"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields.selection,name:ms_stock_variation_drilldown.selection__ms_stock_variation_line__line_type__product
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__product_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "Product"
+msgstr "المنتج"
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "Products"
+msgstr "المنتجات"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields.selection,name:ms_stock_variation_drilldown.selection__ms_stock_variation_line__line_type__location
+msgid "Location reclassification"
+msgstr "إعادة تصنيف المواقع"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__account_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "Stock Valuation Account"
+msgstr "حساب تقييم المخزون"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__line_type
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "Source"
+msgstr "المصدر"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__name
+msgid "Description"
+msgstr "البيان"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__categ_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__quantity
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_list
+msgid "On Hand"
+msgstr "الكمية المتاحة"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__inventory_value
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_list
+msgid "Inventory Value"
+msgstr "قيمة المخزون"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__accounting_value
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_list
+msgid "Journal Items"
+msgstr "رصيد القيود"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_ms_stock_variation_line__difference
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_list
+msgid "Variation"
+msgstr "الفرق"
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_list
+msgid "Stock Moves"
+msgstr "حركات المخزون"
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "With Variation"
+msgstr "بها فرق"
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "In Stock"
+msgstr "له رصيد مخزني"
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "Not In Stock"
+msgstr "بدون رصيد مخزني"
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_ms_stock_variation_line_search
+msgid "Without Product / Locations"
+msgstr "بدون منتج / مواقع"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,help:ms_stock_variation_drilldown.field_ms_stock_variation_line__inventory_value
+msgid "Value of the stock on hand, as shown in the Ending Stock line of the report."
+msgstr "قيمة المخزون الموجود، كما تظهر في سطر مخزون آخر المدة بالتقرير."
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,help:ms_stock_variation_drilldown.field_ms_stock_variation_line__accounting_value
+msgid "Balance of the posted journal items on the stock valuation account, as shown in the Initial Balance line of the report."
+msgstr "رصيد القيود المرحّلة على حساب تقييم المخزون، كما يظهر في سطر الرصيد الافتتاحي بالتقرير."
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,help:ms_stock_variation_drilldown.field_ms_stock_variation_line__difference
+msgid "Inventory Value - Journal Items. Positive: the closing debits the stock valuation account."
+msgstr "قيمة المخزون ناقص رصيد القيود. موجب: قيد الإقفال يجعل حساب تقييم المخزون مدينًا."
+
+#. module: ms_stock_variation_drilldown
+msgid "Inventory Value Trace Line"
+msgstr "سطر تتبّع قيمة المخزون"
+
+#. module: ms_stock_variation_drilldown
+msgid "Opening"
+msgstr "رصيد البداية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Incoming"
+msgstr "وارد"
+
+#. module: ms_stock_variation_drilldown
+msgid "Outgoing"
+msgstr "صادر"
+
+#. module: ms_stock_variation_drilldown
+msgid "Price change"
+msgstr "تغيير تكلفة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Adjustment"
+msgstr "تسوية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Result"
+msgstr "النتيجة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Event"
+msgstr "الحدث"
+
+#. module: ms_stock_variation_drilldown
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: ms_stock_variation_drilldown
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Unit Cost Used"
+msgstr "تكلفة الوحدة المستخدمة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Value Counted"
+msgstr "القيمة المحتسبة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Value on Move"
+msgstr "القيمة المسجلة على الحركة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Explanation"
+msgstr "الشرح"
+
+#. module: ms_stock_variation_drilldown
+msgid "Qty After"
+msgstr "الكمية بعدها"
+
+#. module: ms_stock_variation_drilldown
+msgid "Value After"
+msgstr "القيمة بعدها"
+
+#. module: ms_stock_variation_drilldown
+msgid "Cost After"
+msgstr "التكلفة بعدها"
+
+#. module: ms_stock_variation_drilldown
+msgid "Move"
+msgstr "الحركة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Value"
+msgstr "القيمة"
+
+#. module: ms_stock_variation_drilldown
+msgid "How was this inventory value built?"
+msgstr "كيف تكوّنت قيمة المخزون هذه؟"
+
+#. module: ms_stock_variation_drilldown
+msgid "Inventory value in the report"
+msgstr "قيمة المخزون في التقرير"
+
+#. module: ms_stock_variation_drilldown
+msgid "Difference with the reported value"
+msgstr "فرق عن القيمة الظاهرة في التقرير"
+
+#. module: ms_stock_variation_drilldown
+msgid "Inventory Value: %(product)s (%(method)s)"
+msgstr "قيمة المخزون: %(product)s (%(method)s)"
+
+#. module: ms_stock_variation_drilldown
+msgid "Starting point: last manual cost of the product and the quantity on hand at that time."
+msgstr "نقطة البداية: آخر تكلفة يدوية للمنتج والكمية الموجودة وقتها."
+
+#. module: ms_stock_variation_drilldown
+msgid "Stock was negative: the whole balance is re-valued at the cost of this receipt."
+msgstr "الرصيد كان سالبًا: يُعاد تقييم الرصيد كله بتكلفة هذا الاستلام."
+
+#. module: ms_stock_variation_drilldown
+msgid "Leaves at the average cost recalculated today (%(cost)s). The move itself was valued %(stored)s when it was done: the cost of an earlier receipt changed afterwards."
+msgstr "يخرج بمتوسط التكلفة المعاد حسابه اليوم (%(cost)s). الحركة نفسها قُيّمت بـ %(stored)s وقت تنفيذها: تكلفة استلام سابق تغيّرت بعد ذلك."
+
+#. module: ms_stock_variation_drilldown
+msgid "Standard price at the start."
+msgstr "التكلفة المعيارية في البداية."
+
+#. module: ms_stock_variation_drilldown
+msgid "Standard price changed: the quantity on hand is re-valued, no journal entry is posted."
+msgstr "تغيّرت التكلفة المعيارية: يُعاد تقييم الكمية الموجودة ولا يُرحَّل أي قيد."
+
+#. module: ms_stock_variation_drilldown
+msgid "Counted at the standard price (%(price)s); the move itself carries %(stored)s."
+msgstr "محتسبة بالتكلفة المعيارية (%(price)s)؛ الحركة نفسها مسجّل عليها %(stored)s."
+
+#. module: ms_stock_variation_drilldown
+msgid "Only %(kept)s of %(qty)s are still in stock."
+msgstr "الباقي في المخزون %(kept)s فقط من %(qty)s."
+
+#. module: ms_stock_variation_drilldown
+msgid "The lines above give %(value)s (%(qty)s x %(cost)s) but the report uses %(r_value)s (%(r_qty)s x %(r_cost)s): the cost stored on the product differs from the cost recalculated from the moves, or some quantity is outside the valued moves."
+msgstr "السطور أعلاه تعطي %(value)s (%(qty)s × %(cost)s) لكن التقرير يستخدم %(r_value)s (%(r_qty)s × %(r_cost)s): التكلفة المخزّنة على المنتج تختلف عن التكلفة المعاد حسابها من الحركات، أو توجد كمية خارج الحركات المقيَّمة."
+
+#. module: ms_stock_variation_drilldown
+msgid "%(qty)s x %(cost)s = %(value)s"
+msgstr "%(qty)s × %(cost)s = %(value)s"
+
+#. module: ms_stock_variation_drilldown
+msgid "Manual cost"
+msgstr "تكلفة يدوية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Standard price"
+msgstr "التكلفة المعيارية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Return Cost Gap"
+msgstr "فرق تكلفة المرتجعات"
+
+#. module: ms_stock_variation_drilldown
+msgid "Return Cost Issue"
+msgstr "بها فرق تكلفة مرتجعات"
+
+#. module: ms_stock_variation_drilldown
+msgid "Revalue"
+msgstr "إعادة تقييم"
+
+#. module: ms_stock_variation_drilldown
+msgid "Revalue Receipts with Returns"
+msgstr "إعادة تقييم الاستلامات التي بها مرتجعات"
+
+#. module: ms_stock_variation_drilldown
+msgid "Undo Corrections"
+msgstr "إلغاء التصحيحات"
+
+#. module: ms_stock_variation_drilldown
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: ms_stock_variation_drilldown
+msgid "Current Cost"
+msgstr "التكلفة الحالية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Recalculated Cost (no correction)"
+msgstr "التكلفة المعاد حسابها (بدون تصحيح)"
+
+#. module: ms_stock_variation_drilldown
+msgid "Cost After Correction"
+msgstr "التكلفة بعد التصحيح"
+
+#. module: ms_stock_variation_drilldown
+msgid "Current Inventory Value"
+msgstr "قيمة المخزون الحالية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Inventory Value After Correction"
+msgstr "قيمة المخزون بعد التصحيح"
+
+#. module: ms_stock_variation_drilldown
+msgid "Change in Inventory Value"
+msgstr "التغير في قيمة المخزون"
+
+#. module: ms_stock_variation_drilldown
+msgid "Receipt"
+msgstr "الاستلام"
+
+#. module: ms_stock_variation_drilldown
+msgid "Received"
+msgstr "المستلم"
+
+#. module: ms_stock_variation_drilldown
+msgid "Returned"
+msgstr "المرتجع"
+
+#. module: ms_stock_variation_drilldown
+msgid "Billed (net)"
+msgstr "المفوتر (صافي)"
+
+#. module: ms_stock_variation_drilldown
+msgid "Qty to Correct"
+msgstr "الكمية المطلوب تصحيحها"
+
+#. module: ms_stock_variation_drilldown
+msgid "PO Price"
+msgstr "سعر أمر الشراء"
+
+#. module: ms_stock_variation_drilldown
+msgid "Bill Price"
+msgstr "سعر الفاتورة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Receipt Value Now"
+msgstr "قيمة الاستلام الآن"
+
+#. module: ms_stock_variation_drilldown
+msgid "Receipt Value After"
+msgstr "قيمة الاستلام بعد التصحيح"
+
+#. module: ms_stock_variation_drilldown
+msgid "Difference"
+msgstr "الفرق"
+
+#. module: ms_stock_variation_drilldown
+msgid "Corrections Already Applied"
+msgstr "تصحيحات مطبّقة سابقًا"
+
+#. module: ms_stock_variation_drilldown
+msgid "Nothing to correct for this product."
+msgstr "لا يوجد ما يحتاج تصحيحًا لهذا المنتج."
+
+#. module: ms_stock_variation_drilldown
+msgid "Only an accountant or an inventory administrator can revalue a product."
+msgstr "إعادة تقييم المنتج متاحة للمحاسب أو مدير المخزون فقط."
+
+#. module: ms_stock_variation_drilldown
+msgid "The receipts changed since this screen was opened. Please open it again."
+msgstr "الاستلامات تغيّرت منذ فتح هذه الشاشة. افتحها من جديد."
+
+#. module: ms_stock_variation_drilldown
+msgid "No correction to undo for this product."
+msgstr "لا يوجد تصحيح لإلغائه لهذا المنتج."
+
+#. module: ms_stock_variation_drilldown
+msgid "The cost of the product will be recomputed. Continue?"
+msgstr "سيُعاد حساب تكلفة المنتج. هل تريد المتابعة؟"
+
+#. module: ms_stock_variation_drilldown
+msgid "The applied corrections will be removed and the cost recomputed. Continue?"
+msgstr "ستُحذف التصحيحات المطبّقة ويُعاد حساب التكلفة. هل تريد المتابعة؟"
+
+#. module: ms_stock_variation_drilldown
+msgid "Receipts with vendor returns revalued (%(count)s move(s)). Cost %(old)s -> %(new)s."
+msgstr "تمت إعادة تقييم الاستلامات التي بها مرتجعات للمورد (%(count)s حركة). التكلفة %(old)s ← %(new)s."
+
+#. module: ms_stock_variation_drilldown
+msgid "Revaluation of receipts with vendor returns undone. Cost %(old)s -> %(new)s."
+msgstr "تم إلغاء إعادة تقييم الاستلامات التي بها مرتجعات. التكلفة %(old)s ← %(new)s."
+
+#. module: ms_stock_variation_drilldown
+msgid "These receipts were valued before the return rule: their returned quantity still carries the purchase order price, or their returns left at the average cost. Revalue brings the receipts to the bill price, takes the returns out at the cost of their receipt and Odoo recomputes the cost. No journal entry is posted. New receipts and returns need no action."
+msgstr "هذه الاستلامات قُيّمت قبل تفعيل قاعدة المرتجعات: كميتها المرتجعة ما زالت بسعر أمر الشراء، أو أن مرتجعاتها خرجت بمتوسط التكلفة. إعادة التقييم تنقل الاستلامات إلى سعر الفاتورة وتُخرج المرتجعات بتكلفة استلامها ويعيد Odoo حساب التكلفة. لا يُرحّل أي قيد محاسبي. الاستلامات والمرتجعات الجديدة لا تحتاج أي إجراء."
+
+#. module: ms_stock_variation_drilldown
+msgid "Correction"
+msgstr "طريقة التصحيح"
+
+#. module: ms_stock_variation_drilldown
+msgid "Standard revaluation"
+msgstr "إعادة تقييم قياسية"
+
+#. module: ms_stock_variation_drilldown
+msgid "Manual value"
+msgstr "قيمة يدوية"
+
+#. module: ms_stock_variation_drilldown
+msgid "%(value)s for %(quantity)s %(unit)s returned to the vendor, at the bill price"
+msgstr "%(value)s مقابل %(quantity)s %(unit)s مرتجعة للمورد، بسعر الفاتورة"
+
+#. module: ms_stock_variation_drilldown
+msgid "Return Valued at Receipt Cost"
+msgstr "مرتجع مقيّم بتكلفة الاستلام"
+
+#. module: ms_stock_variation_drilldown
+msgid "Vendor return valued at the unit value of the receipt it returns (bill price) instead of the average cost of the product."
+msgstr "مرتجع للمورد مقيّم بتكلفة وحدة الاستلام الذي يُرجعه (سعر الفاتورة) بدل متوسط تكلفة المنتج."
+
+#. module: ms_stock_variation_drilldown
+msgid "Returns Value Now"
+msgstr "قيمة المرتجعات الآن"
+
+#. module: ms_stock_variation_drilldown
+msgid "Returns Value After"
+msgstr "قيمة المرتجعات بعد التصحيح"
+
+#. module: ms_stock_variation_drilldown
+msgid "Value of the vendor returns of this receipt still counted at the average cost."
+msgstr "قيمة مرتجعات المورد لهذا الاستلام التي ما زالت محسوبة بمتوسط التكلفة."
+
+#. module: ms_stock_variation_drilldown
+msgid "Value of the same returns at the unit value of the receipt: what the receipt brought in for the returned quantity goes out."
+msgstr "قيمة نفس المرتجعات بتكلفة وحدة الاستلام: ما أدخله الاستلام عن الكمية المرتجعة يخرج كما هو."
+
+#. module: ms_stock_variation_drilldown
+msgid "Vendor return: leaves at the cost of its receipt %(receipt)s (bill price), not at the average cost."
+msgstr "مرتجع للمورد: يخرج بتكلفة استلامه %(receipt)s (سعر الفاتورة) وليس بمتوسط التكلفة."
+
+#. module: ms_stock_variation_drilldown
+msgid "Vendor return counted at the average cost: the stock left cannot carry the difference with the cost of its receipt (%(stored)s)."
+msgstr "مرتجع للمورد محسوب بمتوسط التكلفة: المخزون المتبقي لا يتحمل الفرق مع تكلفة استلامه (%(stored)s)."
+
+#. module: ms_stock_variation_drilldown
+msgid "Receipts partly returned to the vendor and valued before the return rule: value missing (or in excess) because their returned quantity still carries the purchase order price instead of the bill price, or because their returns left at the average cost instead of the cost of the receipt. New receipts and returns never show a gap. Use Revalue to correct the cost of the product."
+msgstr "استلامات أُرجع جزء منها للمورد وقُيّمت قبل قاعدة المرتجعات: قيمة ناقصة (أو زائدة) لأن الكمية المرتجعة ما زالت بسعر أمر الشراء بدل سعر الفاتورة، أو لأن مرتجعاتها خرجت بمتوسط التكلفة بدل تكلفة الاستلام. الاستلامات والمرتجعات الجديدة لا تُظهر أي فرق. استخدم إعادة التقييم لتصحيح تكلفة المنتج."
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_company_form_ms_landed_cost
+msgid "Landed Cost Accounts"
+msgstr "حسابات التكاليف الإضافية (LC)"
+
+#. module: ms_stock_variation_drilldown
+#: model_terms:ir.ui.view,arch_db:ms_stock_variation_drilldown.view_company_form_ms_landed_cost
+msgid "Landed Cost Entry Split"
+msgstr "توزيع قيد التكاليف الإضافية"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_res_company__ms_lc_wip_account_id
+msgid "Landed Costs: Consumed in Manufacturing"
+msgstr "حساب نصيب المصروف على التصنيع"
+
+#. module: ms_stock_variation_drilldown
+#: model:ir.model.fields,field_description:ms_stock_variation_drilldown.field_res_company__ms_lc_difference_account_id
+msgid "Landed Costs: Loading Differences"
+msgstr "حساب فروق التحميل (مرتجع / خروج آخر)"

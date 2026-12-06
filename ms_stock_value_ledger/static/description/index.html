@@ -1,0 +1,77 @@
+<section style="max-width:1100px;margin:0 auto;padding:24px 16px;font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:#1f2937;line-height:1.7;">
+<div style="background:#f8f5f7;border:1px solid #e5e0e4;border-left:6px solid #714B67;border-radius:12px;padding:26px 30px;">
+<h1 style="margin:0 0 8px;font-size:30px;color:#714B67;">Stock Value Ledger</h1>
+<p style="margin:0;font-size:17px;color:#4b5563;">One product, every stock move and journal entry in date order, with the inventory value, the stock account balance and the difference between them.</p>
+<p style="margin:14px 0 0;font-size:13px;color:#6b7280;">
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Odoo 19</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Inventory</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Accounting</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Reconciliation</span>
+</p></div>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Why this module</h2>
+<p style="margin:0 0 10px;font-size:15px;color:#4b5563;">When the inventory value of a product and its stock account do not agree, the question is always the same: <b>which document created the difference?</b></p>
+<p style="margin:0 0 10px;font-size:15px;color:#4b5563;">The ledger puts the inventory side and the accounting side of one product next to each other, row by row, and shows how much each document moved the difference.</p>
+<h2 style="font-size:23px;color:#714B67;margin:30px 0 4px;">Key features</h2>
+<table style="width:100%;border-collapse:separate;border-spacing:12px;margin:0 -12px;">
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Both sides on one row</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Running quantity and inventory value next to the stock account balance.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Moves and entries</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Receipts, deliveries, manufacturing, bills, landed costs and manual entries.</p></td>
+</tr>
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Difference per row</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">The running difference and how much the row changed it.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Find the cause</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">The filter "Changed the Difference" keeps only the rows to look at.</p></td>
+</tr>
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Open the document</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Each row opens its stock move or its journal entry.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Optional period</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Earlier rows are summed in one opening balance row.</p></td>
+</tr>
+</table>
+<h2 style="font-size:23px;color:#714B67;margin:30px 0 4px;">How it works</h2>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">1</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">Open the ledger</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">Inventory &gt; Reporting &gt; Stock Value Ledger.</p>
+</div>
+<img src="01_menu.png" alt="Open the ledger" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">2</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">Choose the product</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">Pick the product and, if needed, a period.</p>
+</div>
+<img src="02_wizard.png" alt="Choose the product" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">3</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">Read the ledger</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">Inventory side, accounting side and the difference, in date order.</p>
+</div>
+<img src="03_ledger.png" alt="Read the ledger" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">4</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">Find what changed the difference</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">Use the filter and read the last column.</p>
+</div>
+<img src="04_difference.png" alt="Find what changed the difference" style="width:100%;display:block;"/>
+</div>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Good to know</h2>
+<ul style="margin:0;padding-left:22px;color:#4b5563;font-size:14.5px;">
+<li style="margin-bottom:6px;">Requires the module Stock Variation Drill-down (same author): the ledger uses its valuation computation.</li>
+<li style="margin-bottom:6px;">Visible to Inventory administrators and accounting users. Read-only.</li>
+</ul>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Technical information</h2>
+<table style="border-collapse:collapse;width:100%;font-size:14px;">
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Odoo version</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">19.0 (Community and Enterprise)</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Depends on</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">ms_stock_variation_drilldown</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">License</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">LGPL-3</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Author</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">Mohamed Saied</td></tr>
+</table>
+<div style="margin-top:30px;background:#714B67;border-radius:12px;padding:20px 26px;color:#ffffff;">
+<b style="font-size:18px;">Need help or a customisation?</b>
+<p style="margin:6px 0 0;font-size:14.5px;color:#f3e9f0;">Contact Mohamed Saied: <a href="mailto:MohamedSaiedd53@gmail.com" style="color:#ffffff;font-weight:bold;">MohamedSaiedd53@gmail.com</a>. Free support for installation questions and bug fixes.</p>
+</div></section>

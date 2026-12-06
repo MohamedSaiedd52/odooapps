@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_ms_landed_cost" model="ir.ui.view">
+        <field name="name">res.company.form.ms.landed.cost</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Landed Cost Accounts" name="ms_landed_cost">
+                    <group>
+                        <group string="Landed Cost Entry Split">
+                            <field name="ms_lc_wip_account_id" options="{'no_create': True}"/>
+                            <field name="ms_lc_difference_account_id" options="{'no_create': True}"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert">
+                        <p><b>When both accounts are set</b>, the landed cost entry of average cost products
+                            credits the landed cost expense account with the whole amount (nothing stays on it)
+                            and splits the debit between:</p>
+                        <ul>
+                            <li><b>Stock valuation account:</b> share of the quantity still in stock (weighted average).</li>
+                            <li><b>Consumed in Manufacturing account:</b> share of the quantity consumed in
+                                manufacturing orders before the landed cost was validated.</li>
+                            <li><b>Loading Differences account:</b> share of the quantity returned to the vendor or
+                                that left the stock otherwise (inventory adjustment, scrap, sale). It also receives
+                                the automatic entry posted when a return is validated after the landed cost.</li>
+                        </ul>
+                        <p class="mb-0">If one of the two accounts is empty, the standard behaviour applies: only
+                            the share of the quantity in stock is capitalised and the rest stays on the expense account.</p>
+                    </div>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

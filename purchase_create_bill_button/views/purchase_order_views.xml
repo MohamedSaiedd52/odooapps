@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Odoo 19 replaced the "Create Bill" header button with the
+         "Upload Bill" file uploader. Put the direct button back (same
+         behaviour as Odoo 17/18); "Upload Bill" stays next to it. -->
+    <record id="purchase_order_form_create_bill" model="ir.ui.view">
+        <field name="name">purchase.order.form.create.bill</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/widget[@name='purchase_file_uploader']" position="before">
+                <button name="action_create_invoice" string="Create Bill" type="object"
+                        class="oe_highlight" context="{'create_bill': True}"
+                        invisible="state != 'purchase' or invoice_status != 'to invoice'"
+                        data-hotkey="w"/>
+                <button name="action_create_invoice" string="Create Bill" type="object"
+                        context="{'create_bill': True}"
+                        invisible="state != 'purchase' or invoice_status == 'to invoice' or not order_line"
+                        data-hotkey="w"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

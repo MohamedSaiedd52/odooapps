@@ -1,0 +1,220 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ms_stock_move_edit
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__date
+msgid "Created on"
+msgstr "التاريخ"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__warehouse_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Receipt WH"
+msgstr "اللوكيشن"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__purchase_id
+msgid "Po"
+msgstr "رقم امر التوريد"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__reference
+msgid "Reference"
+msgstr "رقم الاستلام"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__partner_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Vendor"
+msgstr "المورد"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__default_code
+msgid "Code"
+msgstr "كود المادة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__product_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Product"
+msgstr "المادة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__quantity
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_list
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__uom_id
+msgid "Unit of Measure"
+msgstr "وحدة القياس"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__bill_names
+msgid "Invoice Line"
+msgstr "رقم الفاتورة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__bill_rate
+msgid "System Exchange Rate"
+msgstr "معامل تحويل المنظومة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__bill_price_unit
+msgid "Bill unit price"
+msgstr "سعر الفاتوره بالعملة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__bill_currency_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Bill Currency"
+msgstr "عملة الفاتورة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__bill_total
+msgid "Bill Total Value"
+msgstr "اجمالى قيمة الصنف فى الفاتورة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__unit_value
+msgid "Unit Value"
+msgstr "سعر الاستلام بالدينار"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__value
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_list
+msgid "Total Value"
+msgstr "قيمة الاستلام بالدينار"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__currency_id
+msgid "Currency"
+msgstr "عملة الاستلام"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__location_id
+msgid "Source Location"
+msgstr "الموقع المصدر"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__location_dest_id
+msgid "Destination Location"
+msgstr "الموقع الوجهه"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__landed_cost
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_list
+msgid "Landed Cost"
+msgstr "تكلفة المشتريات LC"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__move_id
+msgid "Stock Move"
+msgstr "حركة المخزون"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__picking_type_id
+msgid "Operation Type"
+msgstr "نوع العملية"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__picking_id
+msgid "Transfer"
+msgstr "الشحنة"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__product_categ_id
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__has_bill
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Billed"
+msgstr "مفوتر"
+
+#. module: ms_stock_move_edit
+#: model:ir.model.fields,field_description:ms_stock_move_edit.field_ms_stock_move_edit__move_type
+msgid "Move Type"
+msgstr "نوع الحركة"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_list
+msgid "Receipt Currency"
+msgstr "عملة الاستلام"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_list
+msgid "Move"
+msgstr "الحركة"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Purchases"
+msgstr "المشتريات"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+#: model:ir.model.fields.selection,name:ms_stock_move_edit.selection__ms_stock_move_edit__move_type__in
+msgid "Incoming"
+msgstr "وارد"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+#: model:ir.model.fields.selection,name:ms_stock_move_edit.selection__ms_stock_move_edit__move_type__in
+msgid "Outgoing"
+msgstr "صادر"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+#: model:ir.model.fields.selection,name:ms_stock_move_edit.selection__ms_stock_move_edit__move_type__in
+msgid "Internal / Other"
+msgstr "داخلي / أخرى"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Not Billed"
+msgstr "غير مفوتر"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "With Landed Cost"
+msgstr "عليها تكلفة مشتريات LC"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: ms_stock_move_edit
+#: model_terms:ir.ui.view,arch_db:ms_stock_move_edit.view_ms_stock_move_edit_search
+msgid "Purchase Order"
+msgstr "امر التوريد"
+
+#. module: ms_stock_move_edit
+#: model:ir.actions.act_window,name:ms_stock_move_edit.action_ms_stock_move_edit
+#: model:ir.ui.menu,name:ms_stock_move_edit.menu_ms_stock_move_edit
+#: model:ir.model,name:ms_stock_move_edit.model_ms_stock_move_edit
+msgid "Stock Moves Analysis"
+msgstr "تحليل حركات المخزون"
+

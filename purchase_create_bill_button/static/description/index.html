@@ -1,0 +1,65 @@
+<section style="max-width:1100px;margin:0 auto;padding:24px 16px;font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:#1f2937;line-height:1.7;">
+<div style="background:#f8f5f7;border:1px solid #e5e0e4;border-left:6px solid #714B67;border-radius:12px;padding:26px 30px;">
+<h1 style="margin:0 0 8px;font-size:30px;color:#714B67;">Create Bill Button</h1>
+<p style="margin:0;font-size:17px;color:#4b5563;">The "Create Bill" button is back on the purchase order. One click, a draft vendor bill, no file to upload.</p>
+<p style="margin:14px 0 0;font-size:13px;color:#6b7280;">
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Odoo 19</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Purchase</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">Vendor Bills</span>
+<span style="display:inline-block;background:#ffffff;border:1px solid #d9cfd6;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;color:#714B67;font-weight:600;">No configuration</span>
+</p></div>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Why this module</h2>
+<p style="margin:0 0 10px;font-size:15px;color:#4b5563;">In Odoo 19 the purchase order only offers <b>Upload Bill</b>. To get a vendor bill you have to upload a document first, even when you only want the bill prepared from the order lines.</p>
+<p style="margin:0 0 10px;font-size:15px;color:#4b5563;">This module puts the classic <b>Create Bill</b> button back next to it. It calls the standard Odoo bill creation, so quantities, prices, taxes and the link with the order are exactly the standard ones.</p>
+<h2 style="font-size:23px;color:#714B67;margin:30px 0 4px;">Key features</h2>
+<table style="width:100%;border-collapse:separate;border-spacing:12px;margin:0 -12px;">
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">One click</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Create the draft vendor bill straight from the purchase order.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Upload Bill stays</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">The Odoo 19 button is untouched. Use whichever fits the case.</p></td>
+</tr>
+<tr>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Standard logic</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Uses the native bill creation of Odoo: nothing is recomputed or duplicated.</p></td>
+<td style="width:50%;background:#ffffff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;vertical-align:top;"><b style="color:#714B67;font-size:16px;">Nothing to set up</b><p style="margin:6px 0 0;color:#4b5563;font-size:14px;">Install and the button is there for the orders that have something to bill.</p></td>
+</tr>
+</table>
+<h2 style="font-size:23px;color:#714B67;margin:30px 0 4px;">How it works</h2>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">1</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">Odoo 19 without the module</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">A confirmed purchase order waiting for its bill only shows "Upload Bill".</p>
+</div>
+<img src="01_before.png" alt="Odoo 19 without the module" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">2</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">The Create Bill button</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">After installation the button appears on the same order.</p>
+</div>
+<img src="02_create_bill.png" alt="The Create Bill button" style="width:100%;display:block;"/>
+</div>
+<div style="margin-top:22px;background:#ffffff;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;">
+<div style="padding:14px 20px;background:#faf7f9;border-bottom:1px solid #eeeeee;">
+<span style="display:inline-block;background:#714B67;color:#ffffff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;font-weight:bold;font-size:15px;">3</span>
+<b style="font-size:18px;margin-left:10px;color:#111827;">The vendor bill</b>
+<p style="margin:8px 0 0;color:#4b5563;font-size:14.5px;">The draft bill opens, filled from the order lines and linked to the purchase order.</p>
+</div>
+<img src="03_bill.png" alt="The vendor bill" style="width:100%;display:block;"/>
+</div>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Good to know</h2>
+<ul style="margin:0;padding-left:22px;color:#4b5563;font-size:14.5px;">
+<li style="margin-bottom:6px;">The button follows the standard rule: it is shown when the order has quantities to bill.</li>
+<li style="margin-bottom:6px;">No new model, no new access right, no data migration.</li>
+</ul>
+<h2 style="font-size:23px;color:#714B67;margin:34px 0 10px;">Technical information</h2>
+<table style="border-collapse:collapse;width:100%;font-size:14px;">
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Odoo version</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">19.0 (Community and Enterprise)</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Depends on</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">purchase</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">License</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">LGPL-3</td></tr>
+<tr><td style="border:1px solid #e5e7eb;padding:8px 12px;background:#f9fafb;width:26%;font-weight:600;">Author</td><td style="border:1px solid #e5e7eb;padding:8px 12px;">Mohamed Saied</td></tr>
+</table>
+<div style="margin-top:30px;background:#714B67;border-radius:12px;padding:20px 26px;color:#ffffff;">
+<b style="font-size:18px;">Need help or a customisation?</b>
+<p style="margin:6px 0 0;font-size:14.5px;color:#f3e9f0;">Contact Mohamed Saied: <a href="mailto:MohamedSaiedd53@gmail.com" style="color:#ffffff;font-weight:bold;">MohamedSaiedd53@gmail.com</a>. Free support for installation questions and bug fixes.</p>
+</div></section>

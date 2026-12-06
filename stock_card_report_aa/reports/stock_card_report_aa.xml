@@ -15,7 +15,7 @@
                         t-out="context_timestamp(datetime.datetime.now()).strftime('%Y-%m-%d')"
                     />
                 </div>
-                <div class="col-6 text-right custom_footer">
+                <div class="col-6 text-end custom_footer">
                     <span class="page" />/<span class="topage" />
                 </div>
             </div>
@@ -51,18 +51,26 @@
     </template>
 
     <template id="stock_card_report_aa.report_stock_card_report_aa_base">
-        <t t-foreach="o.product_ids" t-as="product">
-            <div class="page">
-                <div class="row">
-                    <t t-set="title">Stock Card - <t t-out="product.name" /></t>
-                    <h4 class="mt0" t-out="title" style="text-align: center;" />
-                </div>
-                <!-- Display filters -->
-                <t t-call="stock_card_report_aa.report_stock_card_report_aa_filters" />
-                <!-- Display stock card table -->
-                <div class="act_as_table data_table mt4" style="width: 100%;">
-                    <!-- Display header line-->
-                    <t t-call="stock_card_report_aa.report_stock_card_lines_header" />
+        <div class="page">
+            <div class="row">
+                <h4 class="mt0" style="text-align: center;">Stock Card</h4>
+            </div>
+            <!-- Display filters -->
+            <t t-call="stock_card_report_aa.report_stock_card_report_aa_filters" />
+            <!-- One table, one section per product -->
+            <div class="act_as_table data_table mt4" style="width: 100%;">
+                <!-- Display header line-->
+                <t t-call="stock_card_report_aa.report_stock_card_lines_header" />
+                <t t-foreach="o.product_ids" t-as="product">
+                    <!-- Product header row -->
+                    <div class="act_as_row labels product_header">
+                        <div class="act_as_cell left nowrap">
+                            <t t-out="product.display_name" />
+                        </div>
+                        <t t-foreach="range(12)" t-as="i">
+                            <div class="act_as_cell" />
+                        </t>
+                    </div>
                     <!-- Display initial lines -->
                     <t
                         t-set="initial"
@@ -73,6 +81,14 @@
                         <div class="act_as_cell">
                             Initial
                         </div>
+                        <div class="act_as_cell" />
+                        <div class="act_as_cell" />
+                        <div class="act_as_cell" />
+                        <div class="act_as_cell" />
+                        <div class="act_as_cell" />
+                        <div class="act_as_cell" />
+                        <div class="act_as_cell" />
+                        <div class="act_as_cell" />
                         <div class="act_as_cell" />
                         <div class="act_as_cell" />
                         <div class="act_as_cell right">
@@ -91,10 +107,9 @@
                         />
                         <t t-call="stock_card_report_aa.report_stock_card_lines" />
                     </t>
-                </div>
-                <p style="page-break-before:always;" />
+                </t>
             </div>
-        </t>
+        </div>
     </template>
 
     <template id="stock_card_report_aa.report_stock_card_report_aa_filters">
@@ -112,7 +127,7 @@
                     <span t-field="o.date_to" />
                 </div>
                 <div class="act_as_cell">
-                    <span t-field="o.location_id" />
+                    <span t-out="o.location_display" />
                 </div>
             </div>
         </div>
@@ -123,8 +138,16 @@
             <div class="act_as_row labels">
                 <div class="act_as_cell">Date</div>
                 <div class="act_as_cell">Reference</div>
+                <div class="act_as_cell">From</div>
+                <div class="act_as_cell">To</div>
+                <div class="act_as_cell">Source Type</div>
+                <div class="act_as_cell">PO</div>
+                <div class="act_as_cell">Vendor</div>
+                <div class="act_as_cell">Demand</div>
+                <div class="act_as_cell">Quantity</div>
                 <div class="act_as_cell">In</div>
                 <div class="act_as_cell">Out</div>
+                <div class="act_as_cell">Consume</div>
                 <div class="act_as_cell">Balance</div>
             </div>
         </div>
@@ -132,19 +155,44 @@
 
     <template id="stock_card_report_aa.report_stock_card_lines">
         <div class="act_as_row lines">
-            <div class="act_as_cell left">
+            <div class="act_as_cell left nowrap">
                 <t t-out="product_line.date.strftime('%Y-%m-%d')" />
             </div>
             <div class="act_as_cell left">
                 <t t-out="product_line.display_name" />
             </div>
-            <div class="act_as_cell right">
+            <div class="act_as_cell left">
+                <t t-out="product_line.location_from" />
+            </div>
+            <div class="act_as_cell left">
+                <t t-out="product_line.location_to" />
+            </div>
+            <div class="act_as_cell left">
+                <t t-out="product_line.source_type" />
+            </div>
+            <div class="act_as_cell left">
+                <t t-out="product_line.purchase_order" />
+            </div>
+            <div class="act_as_cell left">
+                <t t-out="product_line.vendor_name" />
+            </div>
+            <t t-set="is_finished" t-value="product_line.source_type == 'Manufacturing Finished'" />
+            <div class="act_as_cell right nowrap">
+                <t t-if="is_finished" t-out="'{0:,.3f}'.format(product_line.demand_qty)" />
+            </div>
+            <div class="act_as_cell right nowrap">
+                <t t-if="is_finished" t-out="'{0:,.3f}'.format(product_line.done_qty)" />
+            </div>
+            <div class="act_as_cell right nowrap">
                 <t t-out="'{0:,.3f}'.format(product_line.product_in)" />
             </div>
-            <div class="act_as_cell right">
+            <div class="act_as_cell right nowrap">
                 <t t-out="'{0:,.3f}'.format(product_line.product_out)" />
             </div>
-            <div class="act_as_cell right">
+            <div class="act_as_cell right nowrap">
+                <t t-out="'{0:,.3f}'.format(product_line.product_consume)" />
+            </div>
+            <div class="act_as_cell right nowrap">
                 <t t-out="'{0:,.3f}'.format(product_balance)" />
             </div>
         </div>

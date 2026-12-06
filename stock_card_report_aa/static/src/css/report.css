@@ -21,7 +21,7 @@
     border-left: 0px;
     border-right: 0px;
     text-align: center;
-    font-size: 10px;
+    font-size: 8px;
     padding-right: 3px;
     padding-left: 3px;
     padding-top: 2px;
@@ -44,6 +44,9 @@
 .act_as_cell.right {
     text-align: right;
 }
+.act_as_cell.nowrap {
+    white-space: nowrap;
+}
 .custom_footer {
     font-size: 7px !important;
 }
@@ -56,4 +59,10 @@
     margin-right: auto;
     margin-left: auto;
     font-family: Helvetica, Arial;
+}
+
+.data_table .act_as_row.product_header .act_as_cell {
+    background-color: #dbe5f1 !important;
+    font-weight: bold;
+    text-align: left;
 }
