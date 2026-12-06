@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_stock_receipt_wizz" model="ir.ui.view">
+            <field name="name">Warehouse Receipts Follow-up Report</field>
+            <field name="model">stock.receipts.report</field>
+            <field name="arch" type="xml">
+                <form string="Warehouse Receipts Follow-up Report">
+                    <group>
+                        <group>
+                            <field name="date_from" />
+                            <field name="date_to" />
+                            <field name="location_id" options='{"no_create": true, "no_open": true}'/>
+                        </group >
+                    </group>
+                    <footer>
+                        <button  special="cancel" class="btn-secondary"
+                                 string="Close" />
+                        <button name="print_pro_order_report" string="Print Report"
+                                type="object" class="btn-primary" />
+                    </footer>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="action_stock_move_menu_receipt" model="ir.actions.act_window">
+            <field name="name">Warehouse Receipts Follow-up Report</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">stock.receipts.report</field>
+            <field name="view_id" ref="view_stock_receipt_wizz"/>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+
+        <menuitem  id="menu_wizard_print_stock_receipt"
+                   action="action_stock_move_menu_receipt"
+                   parent="stock.menu_warehouse_report"
+                   name="Warehouse Receipts Follow-up Report"
+                   sequence="1000"
+        />
+
+    </data>
+</odoo>

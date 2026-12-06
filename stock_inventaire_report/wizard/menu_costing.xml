@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_cost_print_report" parent="stock.menu_warehouse_report" name="Costing" sequence="1000"/>
+</odoo>

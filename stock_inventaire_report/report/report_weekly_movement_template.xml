@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_move_week_wiz">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page sir_report sir_small">
+                    <t t-call="stock_inventaire_report.report_style"/>
+                    <h2>Weekly Movement and Stock Coverage Report</h2>
+                    <table class="sir_filters">
+                        <tr>
+                            <td class="sir_label">Start Date</td>
+                            <td class="sir_value"><span t-out="data['date_from']"/></td>
+                            <td class="sir_label">End Date</td>
+                            <td class="sir_value"><span t-out="data['date_to']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Location</td>
+                            <td class="sir_value"><span t-out="data['location_name']"/></td>
+                            <td class="sir_label">Category</td>
+                            <td class="sir_value"><span t-if="data['categ_id']" t-out="data['categ_name']"/><span t-else="">All categories</span></td>
+                        </tr>
+                    </table>
+                    <div t-if="not lignes" class="sir_empty">No data found for the selected criteria.</div>
+                    <table t-else="" class="sir_table sir_zebra">
+                        <thead>
+                            <tr>
+                                <th rowspan="2">Item Code</th>
+                                <th rowspan="2" style="width: 13%">Item Name</th>
+                                <th rowspan="2">Saturday Opening Balance</th>
+                                <th colspan="2">Saturday</th>
+                                <th colspan="2">Sunday</th>
+                                <th colspan="2">Monday</th>
+                                <th colspan="2">Tuesday</th>
+                                <th colspan="2">Wednesday</th>
+                                <th colspan="2">Thursday</th>
+                                <th rowspan="2">Thursday Closing Balance</th>
+                                <th rowspan="2">Weekly Received Total</th>
+                                <th rowspan="2">Weekly Received Average</th>
+                                <th rowspan="2">Weekly Issued Total</th>
+                                <th rowspan="2">Weekly Issued Average</th>
+                                <th rowspan="2">Stock Coverage (Days)</th>
+                            </tr>
+                            <tr>
+                                <th>In</th>
+                                <th>Out</th>
+                                <th>In</th>
+                                <th>Out</th>
+                                <th>In</th>
+                                <th>Out</th>
+                                <th>In</th>
+                                <th>Out</th>
+                                <th>In</th>
+                                <th>Out</th>
+                                <th>In</th>
+                                <th>Out</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="lignes" t-as="l">
+                                <td class="sir_center"><span t-out="l['code']"/></td>
+                                <td><span t-out="l['product_id']"/></td>
+                                <td class="sir_num"><span t-out="l['Balance_begin']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received_day_5']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing_day_5']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received_day_6']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing_day_6']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received_day_0']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing_day_0']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received_day_1']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing_day_1']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received_day_2']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing_day_2']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received_day_3']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing_day_3']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['Balance_end']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['week_received']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['moy_week_received']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['week_outgoing']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['moy_week_outgoing']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['last']" t-options='{"widget": "float", "precision": 2}'/></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

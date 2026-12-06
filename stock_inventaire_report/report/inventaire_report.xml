@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="reportinventaire">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page sir_report">
+                    <t t-call="stock_inventaire_report.report_style"/>
+                    <h2>Items Report</h2>
+                    <table class="sir_filters">
+                        <tr>
+                            <td class="sir_label">Start Date</td>
+                            <td class="sir_value"><span t-out="data['date_from']"/></td>
+                            <td class="sir_label">End Date</td>
+                            <td class="sir_value"><span t-out="data['date_to']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Location</td>
+                            <td class="sir_value"><span t-out="data['location_name']"/></td>
+                            <td class="sir_label">Category</td>
+                            <td class="sir_value"><span t-if="data['categ_id']" t-out="data['categ_name']"/><span t-else="">All categories</span></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Product</td>
+                            <td class="sir_value" colspan="3"><span t-if="data['article']" t-out="data['article_name']"/><span t-else="">All products</span></td>
+                        </tr>
+                    </table>
+                    <div t-if="not lignes" class="sir_empty">No data found for the selected criteria.</div>
+                    <table t-else="" class="sir_table sir_zebra">
+                        <thead>
+                            <tr>
+                                <th style="width: 11%">Internal Reference</th>
+                                <th style="width: 29%">Product</th>
+                                <th>Received Qty</th>
+                                <th>Issued Qty</th>
+                                <th>Stock at Period End</th>
+                                <th>Current Stock</th>
+                                <th>Last Purchase Price</th>
+                                <th>Stock Value</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="lignes" t-as="l">
+                                <td class="sir_center"><span t-out="l['code']"/></td>
+                                <td><span t-out="l['product_id']"/></td>
+                                <td class="sir_num"><span t-out="l['total_stock_in']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                <td class="sir_num"><span t-out="l['total_stock_out']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                <td class="sir_num"><span t-out="l['qty_in_stock_date_to']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                <td class="sir_num"><span t-out="l['qty_in_stock']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                <td class="sir_num"><span t-out="l['purchase_price']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                <td class="sir_num"><span t-out="l['stock_value']" t-options='{"widget": "float", "precision": 3}'/></td>
+                            </tr>
+                            <tr class="sir_total">
+                                <td colspan="7">Total</td>
+                                <td class="sir_num"><span t-out="sum(l['stock_value'] for l in lignes)" t-options='{"widget": "float", "precision": 3}'/></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <template id="report_mouvements_stock">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page sir_report">
+                    <t t-call="stock_inventaire_report.report_style"/>
+                    <h2>Stock Movements Report</h2>
+                    <table class="sir_filters">
+                        <tr>
+                            <td class="sir_label">Start Date</td>
+                            <td class="sir_value"><span t-out="data['date_from']"/></td>
+                            <td class="sir_label">End Date</td>
+                            <td class="sir_value"><span t-out="data['date_to']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Product Category</td>
+                            <td class="sir_value"><span t-if="data['categ_id']" t-out="data['categ_name']"/><span t-else="">All categories</span></td>
+                            <td class="sir_label">Product</td>
+                            <td class="sir_value"><span t-if="data['article']" t-out="data['article_name']"/><span t-else="">All products</span></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Location</td>
+                            <td class="sir_value" colspan="3"><span t-out="data['location_name']"/></td>
+                        </tr>
+                    </table>
+                    <div t-if="not pages" class="sir_empty">No data found for the selected criteria.</div>
+                    <t t-foreach="pages" t-as="page">
+                        <h4><span t-if="page['code']">[<span t-out="page['code']"/>] </span><span t-out="page['name']"/></h4>
+                        <table class="sir_table" style="page-break-inside: avoid;">
+                            <thead>
+                                <tr>
+                                    <th style="width: 20%">Opening Balance</th>
+                                    <th style="width: 20%">Received</th>
+                                    <th style="width: 20%">Issued</th>
+                                    <th style="width: 20%">Closing Balance</th>
+                                    <th style="width: 20%">Number of Movements</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="sir_center" style="direction: ltr;"><span t-out="page['Balance_begin']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                    <td class="sir_center" style="direction: ltr;"><span t-out="page['received']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                    <td class="sir_center" style="direction: ltr;"><span t-out="page['outgoing']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                    <td class="sir_center" style="direction: ltr;"><span t-out="page['Balance_end']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                    <td class="sir_center"><span t-out="len(page['trasaction'])"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <table t-if="page['trasaction']" class="sir_table sir_zebra">
+                            <thead>
+                                <tr>
+                                    <th style="width: 5%">No.</th>
+                                    <th style="width: 10%">Date</th>
+                                    <th style="width: 15%">Reference</th>
+                                    <th style="width: 25%">From</th>
+                                    <th style="width: 25%">To</th>
+                                    <th style="width: 10%">In</th>
+                                    <th style="width: 10%">Out</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr t-foreach="page['trasaction']" t-as="line">
+                                    <t t-set="is_in" t-value="line.location_dest_id.id == data['location_id']"/>
+                                    <td class="sir_center"><span t-out="line_index + 1"/></td>
+                                    <td class="sir_center"><span t-field="line.date" t-options='{"widget": "date"}'/></td>
+                                    <td><span t-field="line.reference"/></td>
+                                    <td><span t-field="line.location_id.complete_name"/></td>
+                                    <td><span t-field="line.location_dest_id.complete_name"/></td>
+                                    <td class="sir_num"><span t-if="is_in" t-out="line.quantity" t-options='{"widget": "float", "precision": 2}'/></td>
+                                    <td class="sir_num"><span t-if="not is_in" t-out="line.quantity" t-options='{"widget": "float", "precision": 2}'/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </t>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

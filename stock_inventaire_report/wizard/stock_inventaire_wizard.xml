@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_stock_inventaire" model="ir.ui.view">
+            <field name="name">Items Report</field>
+            <field name="model">stock.inventaire.report</field>
+            <field name="arch" type="xml">
+                <form string="Items Report">
+                    <group>
+                        <group>
+                            <field name="date_from" />
+                            <field name="date_to" />
+                            <field name="location_id"  options='{"no_create": true, "no_open": true}'/>
+                        </group>
+                        <group>
+                            <field name="allowed_categ_ids" invisible="1"/>
+                            <field name="categ_id" domain="[('id', 'in', allowed_categ_ids)]" options='{"no_create": true, "no_open": true}'/>
+                            <field name="article" domain="[('categ_id', '=', categ_id)] if categ_id else []" options='{"no_create": true, "no_open": true}'/>
+                        </group>
+                    </group>
+                    <footer>
+                        <button  special="cancel" class="btn-secondary"
+                                 string="Close" />
+                        <button name="print_report" string="Print Report"
+                                type="object" class="btn-primary" />
+                    </footer>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="action_stock_inventaire_menu" model="ir.actions.act_window">
+            <field name="name">Items Report</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">stock.inventaire.report</field>
+            <field name="view_id" ref="view_stock_inventaire"/>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+
+        <menuitem  id="menu_wizard_print_stock_inventaire"
+                   action="action_stock_inventaire_menu"
+                   parent="stock.menu_warehouse_report"
+                   name="Items Report"
+        />
+
+        <!--  Stock Move Report      -->
+
+        <record id="view_stock_move_wizz" model="ir.ui.view">
+            <field name="name">Stock Movements Report</field>
+            <field name="model">stock.move.report</field>
+            <field name="arch" type="xml">
+                <form string="Stock Movements Report">
+                    <group>
+                        <group>
+                            <field name="date_from"/>
+                            <field name="categ_id"    options='{"no_create": true, "no_open": true}'/>
+                            <field name="location_id" options='{"no_create": true, "no_open": true}'/>
+                        </group>
+                        <group>
+                            <field name="date_to"/>
+                            <field name="article" domain="[('categ_id', '=', categ_id)] if categ_id else []" options='{"no_create": true, "no_open": true}'/>
+                        </group>
+                    </group>
+                    <footer>
+                        <button  special="cancel" class="btn-secondary"
+                                 string="Close" />
+                        <button name="print_move_report" string="Print Report"
+                                type="object" class="btn-primary" />
+                    </footer>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="action_stock_move_menu" model="ir.actions.act_window">
+            <field name="name">Stock Movements Report</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">stock.move.report</field>
+            <field name="view_id" ref="view_stock_move_wizz"/>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+
+        <menuitem  id="menu_wizard_print_stock_move"
+                   action="action_stock_move_menu"
+                   parent="stock.menu_warehouse_report"
+                   name="Stock Movements Report"
+                   sequence="100"
+        />
+
+    </data>
+</odoo>

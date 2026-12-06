@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_inv_cost_wiz">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page sir_report">
+                    <t t-call="stock_inventaire_report.report_style"/>
+                    <h2>Inventory Cost Report</h2>
+                    <table class="sir_filters">
+                        <tr>
+                            <td class="sir_label">Start Date</td>
+                            <td class="sir_value"><span t-out="data['date_from']"/></td>
+                            <td class="sir_label">End Date</td>
+                            <td class="sir_value"><span t-out="data['date_to']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Location</td>
+                            <td class="sir_value" colspan="3"><span t-out="data['location_name']"/></td>
+                        </tr>
+                    </table>
+                    <div t-if="not lignes" class="sir_empty">No data found for the selected criteria.</div>
+                    <table t-else="" class="sir_table sir_zebra">
+                        <thead>
+                            <tr>
+                                <th rowspan="2" style="width: 8%">Item Code</th>
+                                <th rowspan="2" style="width: 22%">Item Name</th>
+                                <th rowspan="2">Unit</th>
+                                <th colspan="2">Opening Balance</th>
+                                <th colspan="2">Received</th>
+                                <th colspan="2">Issued</th>
+                                <th colspan="2">Closing Balance</th>
+                            </tr>
+                            <tr>
+                                <th>Quantity</th>
+                                <th>Value</th>
+                                <th>Quantity</th>
+                                <th>Value</th>
+                                <th>Quantity</th>
+                                <th>Value</th>
+                                <th>Quantity</th>
+                                <th>Value</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="lignes" t-as="l">
+                                <td class="sir_center"><span t-out="l['code']"/></td>
+                                <td><span t-out="l['product_id']"/></td>
+                                <td class="sir_center"><span t-out="l['unit']"/></td>
+                                <td class="sir_num"><span t-out="l['Balance_begin']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['price_Balance_begin']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['price_received']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['price_outgoing']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['Balance_end']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['price_Balance_end']" t-options='{"widget": "float", "precision": 2}'/></td>
+                            </tr>
+                            <tr class="sir_total">
+                                <td colspan="3">Total</td>
+                                <td/>
+                                <td class="sir_num"><span t-out="sum(l['price_Balance_begin'] for l in lignes)" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td/>
+                                <td class="sir_num"><span t-out="sum(l['price_received'] for l in lignes)" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td/>
+                                <td class="sir_num"><span t-out="sum(l['price_outgoing'] for l in lignes)" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td/>
+                                <td class="sir_num"><span t-out="sum(l['price_Balance_end'] for l in lignes)" t-options='{"widget": "float", "precision": 2}'/></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

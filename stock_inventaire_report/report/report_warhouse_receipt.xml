@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_warhouse_receipt_wiz">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page sir_report sir_small">
+                    <t t-call="stock_inventaire_report.report_style"/>
+                    <h2>Warehouse Receipts Follow-up Report</h2>
+                    <table class="sir_filters">
+                        <tr>
+                            <td class="sir_label">Start Date</td>
+                            <td class="sir_value"><span t-out="data['date_from']"/></td>
+                            <td class="sir_label">End Date</td>
+                            <td class="sir_value"><span t-out="data['date_to']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Location</td>
+                            <td class="sir_value" colspan="3"><span t-out="data['location_name']"/></td>
+                        </tr>
+                    </table>
+                    <div t-if="not lignes" class="sir_empty">No data found for the selected criteria.</div>
+                    <table t-else="" class="sir_table sir_zebra">
+                        <thead>
+                            <tr>
+                                <th>Receipt</th>
+                                <th>Date</th>
+                                <th>Item Code</th>
+                                <th style="width: 16%">Item Name</th>
+                                <th>Received Qty</th>
+                                <th>Unit</th>
+                                <th t-if="has_quality">Released Qty</th>
+                                <th t-if="has_quality">Quality Release Date</th>
+                                <th>Purchase Request</th>
+                                <th>Purchase Order</th>
+                                <th>Request vs Order Difference</th>
+                                <th t-if="has_quality">Order vs Released Difference</th>
+                                <th t-if="has_quality" style="width: 11%">Quality Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="lignes" t-as="l">
+                                <td><span t-out="l['picking_name']"/></td>
+                                <td class="sir_center"><span t-if="l['date_stock']" t-out="l['date_stock']" t-options='{"widget": "date"}'/></td>
+                                <td class="sir_center"><span t-out="l['code']"/></td>
+                                <td><span t-out="l['name']"/></td>
+                                <td class="sir_num"><span t-out="l['quantity_done']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_center"><span t-out="l['unit']"/></td>
+                                <td t-if="has_quality" class="sir_num"><span t-if="l['quality_quantity'] != ''" t-out="l['quality_quantity']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td t-if="has_quality" class="sir_center"><span t-if="l['date_quality']" t-out="l['date_quality']" t-options='{"widget": "date"}'/></td>
+                                <td class="sir_center"><span t-out="l['te']"/></td>
+                                <td class="sir_center"><span t-out="l['po']"/></td>
+                                <td class="sir_num"><span t-if="l['diff_po'] != ''" t-out="l['diff_po']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td t-if="has_quality" class="sir_num"><span t-if="l['diff_quality'] != ''" t-out="l['diff_quality']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td t-if="has_quality"><span t-out="l['quality_req']"/></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

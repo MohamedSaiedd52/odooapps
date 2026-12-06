@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_shipping_cost_wiz">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page sir_report">
+                    <t t-call="stock_inventaire_report.report_style"/>
+                    <h2>Shipment Cost Report (Import)</h2>
+                    <table class="sir_filters">
+                        <tr>
+                            <td class="sir_label">Start Date</td>
+                            <td class="sir_value"><span t-out="data['date_from']"/></td>
+                            <td class="sir_label">End Date</td>
+                            <td class="sir_value"><span t-out="data['date_to']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Location</td>
+                            <td class="sir_value"><span t-out="data['location_name']"/></td>
+                            <td class="sir_label">Shipment No.</td>
+                            <td class="sir_value"><span t-if="data['stock_picking_name']" t-out="data['stock_picking_name']"/><span t-else="">All shipments</span></td>
+                        </tr>
+                    </table>
+                    <div t-if="not lignes" class="sir_empty">No data found for the selected criteria.</div>
+                    <table t-else="" class="sir_table">
+                        <thead>
+                            <tr>
+                                <th style="width: 4%">No.</th>
+                                <th>Date</th>
+                                <th>Shipment No.</th>
+                                <th>Purchase Order</th>
+                                <th>Bill No.</th>
+                                <th style="width: 18%">Item</th>
+                                <th>Quantity</th>
+                                <th>Unit</th>
+                                <th>Purchase Price</th>
+                                <th>Landed Costs</th>
+                                <th>Total Cost</th>
+                                <th>Unit Cost</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <t t-foreach="lignes" t-as="l">
+                                <tr t-foreach="l['item']" t-as="p">
+                                    <t t-if="p_first">
+                                        <td class="sir_center" t-att-rowspan="len(l['item'])"><span t-out="l_index + 1"/></td>
+                                        <td class="sir_center" t-att-rowspan="len(l['item'])"><span t-out="l['date']" t-options='{"widget": "date"}'/></td>
+                                        <td class="sir_center" t-att-rowspan="len(l['item'])"><span t-out="l['picking_id']"/></td>
+                                        <td class="sir_center" t-att-rowspan="len(l['item'])"><span t-out="l['purchase_id']"/></td>
+                                        <td class="sir_center" t-att-rowspan="len(l['item'])"><span t-out="l['invoice_id']"/></td>
+                                    </t>
+                                    <td><span t-out="p['product_id']"/></td>
+                                    <td class="sir_num"><span t-out="p['quantity']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                    <td class="sir_center"><span t-out="p['unit']"/></td>
+                                    <td class="sir_num"><span t-out="p['price']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                    <td class="sir_num"><span t-out="sum(c['cost'] for c in p['cost'])" t-options='{"widget": "float", "precision": 3}'/></td>
+                                    <td class="sir_num"><span t-out="p['total_cost']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                    <td class="sir_num"><span t-out="p['unit_cost']" t-options='{"widget": "float", "precision": 3}'/></td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+    <data>
+        <record model='ir.ui.view' id='wizard_form'>
+            <field name="name">wizard.stock.history.form</field>
+            <field name="model">wizard.stock.history</field>
+            <field name="arch" type="xml">
+                <form string="Wizard">
+                        <group string="Warehouse">
+                            <field name="warehouse" widget="many2many_tags"/>
+                        </group>
+                        <notebook>
+                            <page string="Category">
+                                <field name="category">
+                                    <list>
+                                        <field name="name" />
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    <footer>
+                        <button name="export_xls" type="object"
+                                string="Export Product with Stock Info" class="btn-primary"
+                                icon="fa-download"/>
+                        <button string="Cancel" class="oe_link" special="cancel" />
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record model='ir.actions.act_window' id='wizard_act'>
+            <field name="name">Export product stock in Excel</field>
+            <field name="res_model">wizard.stock.history</field>
+            <field name="view_mode">form</field>
+            <field name="view_id" ref="wizard_form"/>
+            <field name="target">new</field>
+        </record>
+
+        <record id="stock_xlsx" model="ir.actions.report">
+            <field name="name">Product Stock Info</field>
+            <field name="model">wizard.stock.history</field>
+            <field name="report_type">xlsx</field>
+            <field name="report_name">export_stockinfo_with_out_cost_xls.stock_report_xls.xlsx</field>
+            <field name="report_file">export_stockinfo_with_out_cost_xls.stock_report_xls.xlsx</field>
+        </record>
+
+        <menuitem name="Current stock summary in Excel"
+                  parent="stock.menu_warehouse_report"
+                  id="export_excel"
+                  action="wizard_act"
+                  sequence="3"/>
+    </data>
+</odoo>

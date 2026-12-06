@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_stock_warehouse_audit_wizz" model="ir.ui.view">
+            <field name="name">Warehouse Trial Balance Report</field>
+            <field name="model">stock.audit.report</field>
+            <field name="arch" type="xml">
+                <form string="Warehouse Trial Balance Report">
+                    <group>
+                        <group>
+                            <field name="date_from" />
+                            <field name="date_to" />
+                            <field name="location_id" options='{"no_create": true, "no_open": true}'/>
+                            <field name="allowed_categ_ids" invisible="1"/>
+                            <field name="categ_id" domain="[('id', 'in', allowed_categ_ids)]" options='{"no_create": true, "no_open": true}'/>
+                        </group >
+                    </group>
+                    <footer>
+                        <button  special="cancel" class="btn-secondary"
+                                 string="Close" />
+                        <button name="print_pro_order_report" string="Print Report"
+                                type="object" class="btn-primary" />
+                    </footer>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="action_warehouse_audit_menu" model="ir.actions.act_window">
+            <field name="name">Warehouse Trial Balance Report</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">stock.audit.report</field>
+            <field name="view_id" ref="view_stock_warehouse_audit_wizz"/>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+
+        <menuitem  id="menu_wizard_print_warehouse_audit"
+                   action="action_warehouse_audit_menu"
+                   parent="stock.menu_warehouse_report"
+                   name="Warehouse Trial Balance Report"
+                   sequence="1000"
+        />
+
+    </data>
+</odoo>

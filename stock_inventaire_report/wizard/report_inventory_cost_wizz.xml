@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_inventory_cost_wizz" model="ir.ui.view">
+            <field name="name">Inventory Cost Report</field>
+            <field name="model">inventory.cost.report</field>
+            <field name="arch" type="xml">
+                <form string="Inventory Cost Report">
+                    <group>
+                        <group>
+                            <field name="date_from" />
+                            <field name="date_to" />
+                            <field name="location_id" options='{"no_create": true, "no_open": true}'/>
+                        </group >
+                    </group>
+                    <footer>
+                        <button  special="cancel" class="btn-secondary"
+                                 string="Close" />
+                        <button name="print_pro_order_report" string="Print Report"
+                                type="object" class="btn-primary" />
+                    </footer>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="action_inventory_cost_menu" model="ir.actions.act_window">
+            <field name="name">Inventory Cost Report</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">inventory.cost.report</field>
+            <field name="view_id" ref="view_inventory_cost_wizz"/>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+
+        <menuitem  id="menu_wizard_print_inventory_cost"
+                   action="action_inventory_cost_menu"
+                   parent="stock_inventaire_report.menu_cost_print_report"
+                   name="Inventory Cost Report"
+                   sequence="1000"
+        />
+
+    </data>
+</odoo>

@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stock_inventaire_report,stock.inventaire.report,model_stock_inventaire_report,stock.group_stock_manager,1,1,1,1
+access_stock_move_report,stock.move.report,model_stock_move_report,stock.group_stock_manager,1,1,1,1
+access_stock_receipts_report,stock.receipts.report,model_stock_receipts_report,stock.group_stock_manager,1,1,1,1
+access_stock_audit_report,stock.audit.report,model_stock_audit_report,stock.group_stock_manager,1,1,1,1
+access_week_move_report,week.move.report,model_week_move_report,stock.group_stock_manager,1,1,1,1
+access_inventory_cost_report,inventory.cost.report,model_inventory_cost_report,stock.group_stock_manager,1,1,1,1
+access_shipping_cost,shipping.cost,model_shipping_cost,stock.group_stock_manager,1,1,1,1
+access_stock_inventaire_report_erp_manager,stock.inventaire.report erp manager,model_stock_inventaire_report,base.group_erp_manager,1,1,1,1
+access_stock_move_report_erp_manager,stock.move.report erp manager,model_stock_move_report,base.group_erp_manager,1,1,1,1

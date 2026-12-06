@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="view_shipping_cost_wizz" model="ir.ui.view">
+            <field name="name">Shipment Cost Report (Import)</field>
+            <field name="model">shipping.cost</field>
+            <field name="arch" type="xml">
+                <form string="Shipment Cost Report (Import)">
+                    <group>
+                        <group>
+                            <field name="date_from" />
+                            <field name="date_to" />
+                            <field name="location_id" options='{"no_create": true, "no_open": true}'/>
+                            <field name="stock_picking_id" domain="[('location_dest_id', 'child_of', location_id), ('picking_type_id.code', '=', 'incoming'), ('state', '=', 'done')] if location_id else [('picking_type_id.code', '=', 'incoming'), ('state', '=', 'done')]" options='{"no_create": true, "no_open": true}'/>
+                        </group >
+                    </group>
+                    <footer>
+                        <button  special="cancel" class="btn-secondary"
+                                 string="Close" />
+                        <button name="print_report" string="Print Report"
+                                type="object" class="btn-primary" />
+                    </footer>
+
+                </form>
+            </field>
+        </record>
+
+        <record id="action_shipping_cost_menu" model="ir.actions.act_window">
+            <field name="name">Shipment Cost Report (Import)</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">shipping.cost</field>
+            <field name="view_id" ref="view_shipping_cost_wizz"/>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+        <menuitem  id="menu_wizard_print_shipping_cost"
+                   action="action_shipping_cost_menu"
+                   parent="stock_inventaire_report.menu_cost_print_report"
+                   name="Shipment Cost Report (Import)"
+                   sequence="1000"
+        />
+
+    </data>
+</odoo>

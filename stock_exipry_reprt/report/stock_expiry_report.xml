@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+
+    <record id="stock_expiry_pdf" model="ir.actions.report">
+        <field name="name">Stock Expiry Report</field>
+        <field name="model">stockz.expiry</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_exipry_reprt.stock_expiry_reports</field>
+        <field name="report_file">stock_exipry_reprt.stock_expiry_reports</field>
+        <field name="paperformat_id" ref="stock_exipry_reprt.paperformat_landscape"/>
+    </record>
+
+</odoo>

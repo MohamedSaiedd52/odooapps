@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_warehouse_audit_wiz">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page sir_report">
+                    <t t-call="stock_inventaire_report.report_style"/>
+                    <h2>Warehouse Trial Balance Report</h2>
+                    <table class="sir_filters">
+                        <tr>
+                            <td class="sir_label">Start Date</td>
+                            <td class="sir_value"><span t-out="data['date_from']"/></td>
+                            <td class="sir_label">End Date</td>
+                            <td class="sir_value"><span t-out="data['date_to']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="sir_label">Location</td>
+                            <td class="sir_value"><span t-out="data['location_name']"/></td>
+                            <td class="sir_label">Category</td>
+                            <td class="sir_value"><span t-if="data['categ_id']" t-out="data['categ_name']"/><span t-else="">All categories</span></td>
+                        </tr>
+                    </table>
+                    <div t-if="not lignes" class="sir_empty">No data found for the selected criteria.</div>
+                    <table t-else="" class="sir_table sir_zebra">
+                        <thead>
+                            <tr>
+                                <th style="width: 8%">Item Code</th>
+                                <th style="width: 22%">Item Name</th>
+                                <th>Unit</th>
+                                <th>Opening Balance</th>
+                                <th>Received</th>
+                                <th>Issued</th>
+                                <th>Closing Balance</th>
+                                <th>Minimum Order Qty</th>
+                                <th>Maximum Order Qty</th>
+                                <th>Difference from Minimum</th>
+                                <th>Difference from Maximum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="lignes" t-as="l">
+                                <td class="sir_center"><span t-out="l['code']"/></td>
+                                <td><span t-out="l['product_id']"/></td>
+                                <td class="sir_center"><span t-out="l['unit']"/></td>
+                                <td class="sir_num"><span t-out="l['Balance_begin']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['received']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['outgoing']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['Balance_end']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['min']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['max']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['min_end']" t-options='{"widget": "float", "precision": 2}'/></td>
+                                <td class="sir_num"><span t-out="l['max_end']" t-options='{"widget": "float", "precision": 2}'/></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

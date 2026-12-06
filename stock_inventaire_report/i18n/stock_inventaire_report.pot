@@ -1,0 +1,809 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_inventaire_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20260628\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 11:01+0000\n"
+"PO-Revision-Date: 2026-12-06 11:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "All categories"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "All products"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "All shipments"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__allowed_categ_ids
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__allowed_categ_ids
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_wizard_mixin__allowed_categ_ids
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__allowed_categ_ids
+msgid "Allowed Categ"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Bill No."
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__categ_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__categ_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__categ_id
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Category"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_inventory_cost_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_shipping_cost_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_inventaire
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_move_week_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_move_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_receipt_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_warehouse_audit_wizz
+msgid "Close"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Closing Balance"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_cost_print_report
+msgid "Costing"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__create_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__create_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__create_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__create_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__create_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__create_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__create_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__create_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__create_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__create_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__create_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__create_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Current Stock"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Date"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Difference from Maximum"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Difference from Minimum"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_inv_cost_wiz__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_mouvements_stock__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_move_week_wiz__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_shipping_cost_wiz__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_warehouse_audit_wiz__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_warhouse_receipt_wiz__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_reportinventaire__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report_mixin__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_wizard_mixin__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__display_name
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__date_to
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__date_to
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__date_to
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__date_to
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__date_to
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__date_to
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__date_to
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "End Date"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+msgid "From"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_inv_cost_wiz__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_mouvements_stock__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_move_week_wiz__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_shipping_cost_wiz__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_warehouse_audit_wiz__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_report_warhouse_receipt_wiz__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_report_stock_inventaire_report_reportinventaire__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report_mixin__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_wizard_mixin__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__id
+msgid "ID"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "In"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Internal Reference"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.actions.act_window,name:stock_inventaire_report.action_inventory_cost_menu
+#: model:ir.actions.report,name:stock_inventaire_report.report_iventory_cost
+#: model:ir.model,name:stock_inventaire_report.model_report_stock_inventaire_report_report_inv_cost_wiz
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_wizard_print_inventory_cost
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_inventory_cost_wizz
+msgid "Inventory Cost Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_inventory_cost_report
+msgid "Inventory Cost Report Wizard"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Issued"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Issued Qty"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Item"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Item Code"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Item Name"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.actions.act_window,name:stock_inventaire_report.action_stock_inventaire_menu
+#: model:ir.actions.report,name:stock_inventaire_report.action_report_inventaire
+#: model:ir.model,name:stock_inventaire_report.model_report_stock_inventaire_report_reportinventaire
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_wizard_print_stock_inventaire
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_inventaire
+msgid "Items Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_stock_inventaire_report
+msgid "Items Report Wizard"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Landed Costs"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Last Purchase Price"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__write_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__write_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__write_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__write_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__write_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__write_uid
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__write_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__write_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__write_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__write_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__write_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__write_date
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__location_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__location_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__location_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__location_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__location_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__location_id
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__location_id
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Location"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Maximum Order Qty"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Minimum Order Qty"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Monday"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Monday In"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Monday Out"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "No data found for the selected criteria."
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "No."
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+msgid "Number of Movements"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Opening Balance"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Order vs Released Difference"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Out"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/wizard/report_weekly_mouvment.py:0
+msgid "Please select a Saturday as the start date."
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_inventory_cost_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_shipping_cost_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_inventaire
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_move_week_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_move_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_receipt_wizz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_warehouse_audit_wizz
+msgid "Print Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__article
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__article
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Product"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__categ_id
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+msgid "Product Category"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Purchase Order"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Purchase Price"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Purchase Request"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Quality Notes"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Quality Release Date"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Quantity"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Receipt"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+msgid "Received"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Received Qty"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+msgid "Reference"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Released Qty"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Request vs Order Difference"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Saturday"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Saturday In"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Saturday Opening Balance"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Saturday Out"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.actions.act_window,name:stock_inventaire_report.action_shipping_cost_menu
+#: model:ir.actions.report,name:stock_inventaire_report.report_shipping_cost
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_wizard_print_shipping_cost
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_shipping_cost_wizz
+msgid "Shipment Cost Report (Import)"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__stock_picking_id
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Shipment No."
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_report_stock_inventaire_report_report_shipping_cost_wiz
+msgid "Shipping Cost Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_shipping_cost
+msgid "Shipping Cost Report Wizard"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_inventory_cost_report__date_from
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_shipping_cost__date_from
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_audit_report__date_from
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_inventaire_report__date_from
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_move_report__date_from
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_stock_receipts_report__date_from
+#: model:ir.model.fields,field_description:stock_inventaire_report.field_week_move_report__date_from
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Start Date"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Stock Coverage (Days)"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_stock_inventaire_report_mixin
+msgid "Stock Inventaire Report Helpers"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_stock_inventaire_wizard_mixin
+msgid "Stock Inventaire Report Wizard Mixin"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.actions.act_window,name:stock_inventaire_report.action_stock_move_menu
+#: model:ir.actions.report,name:stock_inventaire_report.action_report_move
+#: model:ir.model,name:stock_inventaire_report.model_report_stock_inventaire_report_report_mouvements_stock
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_wizard_print_stock_move
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_move_wizz
+msgid "Stock Movements Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_stock_move_report
+msgid "Stock Movements Report Wizard"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Stock Value"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Stock at Period End"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Sunday"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Sunday In"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Sunday Out"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_outgoing_receiving_comparison_template.py:0
+msgid ""
+"This report needs the production material requests (model "
+"'stock.move.demand.prod'), which is not available in this database."
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Thursday"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Thursday Closing Balance"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Thursday In"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Thursday Out"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_mouvements_stock
+msgid "To"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.reportinventaire
+msgid "Total"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Total Cost"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Tuesday"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Tuesday In"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Tuesday Out"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+msgid "Unit"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_shipping_cost_wiz
+msgid "Unit Cost"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_inv_cost_wiz
+msgid "Value"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_report_stock_inventaire_report_report_warehouse_audit_wiz
+msgid "Warehouse Audit Balance Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_stock_audit_report
+msgid "Warehouse Audit Balance Report Wizard"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.actions.act_window,name:stock_inventaire_report.action_stock_move_menu_receipt
+#: model:ir.actions.report,name:stock_inventaire_report.report_warhouse_receipt
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_wizard_print_stock_receipt
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warhouse_receipt_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_receipt_wizz
+msgid "Warehouse Receipts Follow-up Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_report_stock_inventaire_report_report_warhouse_receipt_wiz
+msgid "Warehouse Receipts Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_stock_receipts_report
+msgid "Warehouse Receipts Report Wizard"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.actions.act_window,name:stock_inventaire_report.action_warehouse_audit_menu
+#: model:ir.actions.report,name:stock_inventaire_report.report_warehouse_audit_balance
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_wizard_print_warehouse_audit
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_warehouse_audit_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_warehouse_audit_wizz
+msgid "Warehouse Trial Balance Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/wizard/report_weekly_mouvment.py:0
+msgid "Warning"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Wednesday"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Wednesday In"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+msgid "Wednesday Out"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Weekly Issued Average"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Weekly Issued Total"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_report_stock_inventaire_report_report_move_week_wiz
+msgid "Weekly Movement Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#: model:ir.model,name:stock_inventaire_report.model_week_move_report
+msgid "Weekly Movement Report Wizard"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model:ir.actions.act_window,name:stock_inventaire_report.action_move_week_menu
+#: model:ir.actions.report,name:stock_inventaire_report.report_move_week
+#: model:ir.actions.report,name:stock_inventaire_report.report_move_week_xlsx
+#: model:ir.ui.menu,name:stock_inventaire_report.menu_wizard_print_move_week
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.view_stock_move_week_wizz
+msgid "Weekly Movement and Stock Coverage Report"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Weekly Received Average"
+msgstr ""
+
+#. module: stock_inventaire_report
+#. odoo-python
+#: code:addons/stock_inventaire_report/report/report_weekly_movement_template.py:0
+#: model_terms:ir.ui.view,arch_db:stock_inventaire_report.report_move_week_wiz
+msgid "Weekly Received Total"
+msgstr ""

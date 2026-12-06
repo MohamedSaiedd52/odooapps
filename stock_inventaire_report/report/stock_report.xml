@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- All the reports are printed from their wizard: no binding to the Print menu. -->
+    <record id="action_report_inventaire" model="ir.actions.report">
+        <field name="name">Items Report</field>
+        <field name="model">stock.inventaire.report</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_inventaire_report.reportinventaire</field>
+        <field name="report_file">stock_inventaire_report.reportinventaire</field>
+        <field name="paperformat_id" ref="stock_inventaire_report.paperformat_landscape"/>
+    </record>
+
+    <record id="action_report_move" model="ir.actions.report">
+        <field name="name">Stock Movements Report</field>
+        <field name="model">stock.move.report</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_inventaire_report.report_mouvements_stock</field>
+        <field name="report_file">stock_inventaire_report.report_mouvements_stock</field>
+        <field name="paperformat_id" ref="stock_inventaire_report.paperformat_landscape"/>
+    </record>
+
+    <record id="report_warhouse_receipt" model="ir.actions.report">
+        <field name="name">Warehouse Receipts Follow-up Report</field>
+        <field name="model">stock.receipts.report</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_inventaire_report.report_warhouse_receipt_wiz</field>
+        <field name="report_file">stock_inventaire_report.report_warhouse_receipt_wiz</field>
+        <field name="paperformat_id" ref="stock_inventaire_report.paperformat_landscape"/>
+    </record>
+
+    <record id="report_warehouse_audit_balance" model="ir.actions.report">
+        <field name="name">Warehouse Trial Balance Report</field>
+        <field name="model">stock.audit.report</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_inventaire_report.report_warehouse_audit_wiz</field>
+        <field name="report_file">stock_inventaire_report.report_warehouse_audit_wiz</field>
+        <field name="paperformat_id" ref="stock_inventaire_report.paperformat_landscape"/>
+    </record>
+
+    <record id="report_move_week" model="ir.actions.report">
+        <field name="name">Weekly Movement and Stock Coverage Report</field>
+        <field name="model">week.move.report</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_inventaire_report.report_move_week_wiz</field>
+        <field name="report_file">stock_inventaire_report.report_move_week_wiz</field>
+        <field name="paperformat_id" ref="stock_inventaire_report.paperformat_landscape"/>
+    </record>
+
+    <record id="report_move_week_xlsx" model="ir.actions.report">
+        <field name="name">Weekly Movement and Stock Coverage Report</field>
+        <field name="model">week.move.report</field>
+        <field name="report_type">xlsx</field>
+        <field name="report_name">stock_inventaire_report.report_move_week_wiz</field>
+        <field name="report_file">stock_inventaire_report.report_move_week_wiz</field>
+    </record>
+
+    <record id="report_iventory_cost" model="ir.actions.report">
+        <field name="name">Inventory Cost Report</field>
+        <field name="model">inventory.cost.report</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_inventaire_report.report_inv_cost_wiz</field>
+        <field name="report_file">stock_inventaire_report.report_inv_cost_wiz</field>
+        <field name="paperformat_id" ref="stock_inventaire_report.paperformat_landscape"/>
+    </record>
+
+    <record id="report_shipping_cost" model="ir.actions.report">
+        <field name="name">Shipment Cost Report (Import)</field>
+        <field name="model">shipping.cost</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">stock_inventaire_report.report_shipping_cost_wiz</field>
+        <field name="report_file">stock_inventaire_report.report_shipping_cost_wiz</field>
+        <field name="paperformat_id" ref="stock_inventaire_report.paperformat_landscape"/>
+    </record>
+
+</odoo>

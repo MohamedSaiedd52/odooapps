@@ -1,0 +1,142 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_exipry_reprt
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20260628\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 11:01+0000\n"
+"PO-Revision-Date: 2026-12-06 11:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "All locations"
+msgstr "كل المواقع"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "All products"
+msgstr "كل الأصناف"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_wizard_reportz
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__current_user
+msgid "Current User"
+msgstr "المستخدم الحالي"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__date_start
+msgid "Date Start"
+msgstr "تاريخ البداية"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_report_stock_exipry_reprt_stock_expiry_reports__display_name
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__date_end
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "End Date"
+msgstr "تاريخ الانتهاء"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "Expiry Date"
+msgstr "تاريخ انتهاء الصلاحية"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_report_stock_exipry_reprt_stock_expiry_reports__id
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__int_location
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "Location"
+msgstr "إسم المخزن"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "Lot/Serial Number"
+msgstr "رقم التشغيلة / الرقم التسلسلي"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "No expiring products were found in the selected location."
+msgstr "لا توجد منتجات منتهية الصلاحية في الموقع المحدد"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "No products expire in this period."
+msgstr "لا توجد منتجات منتهية الصلاحية في هذه الفترة"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_wizard_reportz
+msgid "Print"
+msgstr "طباعة"
+
+#. module: stock_exipry_reprt
+#: model:ir.model.fields,field_description:stock_exipry_reprt.field_stockz_expiry__product_id
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "Product"
+msgstr "الصنف"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "Product Code"
+msgstr "كود الصنف"
+
+#. module: stock_exipry_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+msgid "Start Date"
+msgstr "تاريخ البداية"
+
+#. module: stock_exipry_reprt
+#: model:ir.actions.act_window,name:stock_exipry_reprt.action_stock_wizardz
+#: model:ir.actions.report,name:stock_exipry_reprt.stock_expiry_pdf
+#: model:ir.model,name:stock_exipry_reprt.model_report_stock_exipry_reprt_stock_expiry_reports
+#: model:ir.ui.menu,name:stock_exipry_reprt.menu_stock_reprt
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_expiry_reports
+#: model_terms:ir.ui.view,arch_db:stock_exipry_reprt.stock_wizard_reportz
+msgid "Stock Expiry Report"
+msgstr "تقرير انتهاء الصلاحية"
+
+#. module: stock_exipry_reprt
+#: model:ir.model,name:stock_exipry_reprt.model_stockz_expiry
+msgid "Stock Expiry Report Wizard"
+msgstr "معالج تقرير انتهاء الصلاحية"
